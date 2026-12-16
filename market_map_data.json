@@ -1,0 +1,5699 @@
+[
+ {
+  "name": "IDBI Bank",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 81331.17,
+  "sector": "Banks",
+  "industry": "Private Sector Bank",
+  "pe": 9.8
+ },
+ {
+  "name": "Meesho",
+  "tier": "Smallcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 122826.15,
+  "sector": "Retailing",
+  "industry": "E-Retail/ E-Commerce",
+  "pe": 76.9
+ },
+ {
+  "name": "Hindustan Copper",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 38415.03,
+  "sector": "Non - Ferrous Metals",
+  "industry": "Copper",
+  "pe": 24.9
+ },
+ {
+  "name": "Piramal Finance",
+  "tier": "Smallcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 42329.67,
+  "sector": "Finance",
+  "industry": "Housing Finance Company",
+  "pe": 73.7
+ },
+ {
+  "name": "Aster DM Healthcare",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 69345.83,
+  "sector": "Healthcare Services",
+  "industry": "Hospital",
+  "pe": 131.9
+ },
+ {
+  "name": "Narayana Hrudayalaya",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 42543.09,
+  "sector": "Healthcare Services",
+  "industry": "Hospital",
+  "pe": 47.5
+ },
+ {
+  "name": "Gland Pharma",
+  "tier": "Smallcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 55071.02,
+  "sector": "Pharmaceuticals & Biotechnology",
+  "industry": "Pharmaceuticals",
+  "pe": 43.7
+ },
+ {
+  "name": "Sona BLW (Sonacoms)",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": null,
+  "sector": null,
+  "industry": null,
+  "pe": null
+ },
+ {
+  "name": "Welspun Corp",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 58097.25,
+  "sector": "Industrial Products",
+  "industry": "Iron & Steel Products",
+  "pe": 24.5
+ },
+ {
+  "name": "Navin Fluorine",
+  "tier": "Smallcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 58876.05,
+  "sector": "Chemicals & Petrochemicals",
+  "industry": "Specialty Chemicals",
+  "pe": 63.9
+ },
+ {
+  "name": "Himadri Speciality Chemical",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 30378.23,
+  "sector": "Chemicals & Petrochemicals",
+  "industry": "Carbon Black",
+  "pe": 35.4
+ },
+ {
+  "name": "Poonawalla Fincorp",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 44763.15,
+  "sector": "Finance",
+  "industry": "Non Banking Financial Company (NBFC)",
+  "pe": 44.1
+ },
+ {
+  "name": "Bandhan Bank",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 25391.12,
+  "sector": "Banks",
+  "industry": "Private Sector Bank",
+  "pe": 13.6
+ },
+ {
+  "name": "Delhivery",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 34992.05,
+  "sector": "Transport Services",
+  "industry": "Logistics Solution Provider",
+  "pe": 166.6
+ },
+ {
+  "name": "Angel One",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 35373.21,
+  "sector": "Capital Markets",
+  "industry": "Stockbroking & Allied",
+  "pe": 30.7
+ },
+ {
+  "name": "PhysicsWallah",
+  "tier": "Smallcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 42279.25,
+  "sector": "Other Consumer Services",
+  "industry": "E-Learning",
+  "pe": 283.1
+ },
+ {
+  "name": "Wockhardt",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 37885.32,
+  "sector": "Pharmaceuticals & Biotechnology",
+  "industry": "Pharmaceuticals",
+  "pe": 94.9
+ },
+ {
+  "name": "Garden Reach Shipbuilders",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": null,
+  "sector": "Aerospace & Defense",
+  "industry": "Aerospace & Defense",
+  "pe": 31.1
+ },
+ {
+  "name": "Star Health Insurance",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": null,
+  "sector": null,
+  "industry": null,
+  "pe": null
+ },
+ {
+  "name": "Tata Technologies",
+  "tier": "Smallcap",
+  "verdict": "AMBER/AVOID",
+  "marketCapCr": 27920.13,
+  "sector": "IT - Services",
+  "industry": "IT Enabled Services",
+  "pe": 42.6
+ },
+ {
+  "name": "MRPL",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": null,
+  "sector": "Petroleum Products",
+  "industry": "Refineries & Marketing",
+  "pe": 6.6
+ },
+ {
+  "name": "Karur Vysya Bank",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 31350.66,
+  "sector": "Banks",
+  "industry": "Private Sector Bank",
+  "pe": 10.6
+ },
+ {
+  "name": "Aegis Logistics",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 48842.05,
+  "sector": "Gas",
+  "industry": "Trading - Gas",
+  "pe": 39.9
+ },
+ {
+  "name": "Cholamandalam Financial Holdings",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 26833.39,
+  "sector": "Finance",
+  "industry": "Investment Company",
+  "pe": 9.7
+ },
+ {
+  "name": "Amber Enterprises",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 24087.88,
+  "sector": "Consumer Durables",
+  "industry": "Household Appliances",
+  "pe": 142.5
+ },
+ {
+  "name": "Dr Lal PathLabs",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": null,
+  "sector": null,
+  "industry": null,
+  "pe": null
+ },
+ {
+  "name": "Sai Life Sciences",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 42833.81,
+  "sector": "Pharmaceuticals & Biotechnology",
+  "industry": "Pharmaceuticals",
+  "pe": 112
+ },
+ {
+  "name": "CDSL",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 29076.08,
+  "sector": "Capital Markets",
+  "industry": "Depositories, Clearing Houses and Other Intermediaries",
+  "pe": 57.6
+ },
+ {
+  "name": "Netweb Technologies",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 26133.14,
+  "sector": "IT - Services",
+  "industry": "IT Enabled Services",
+  "pe": 71
+ },
+ {
+  "name": "Tenneco Clean Air India",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 20035.53,
+  "sector": "Auto Components",
+  "industry": "Auto Components & Equipments",
+  "pe": 31.1
+ },
+ {
+  "name": "Nuvama Wealth Management",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 32510.18,
+  "sector": "Capital Markets",
+  "industry": "Stockbroking & Allied",
+  "pe": 28.7
+ },
+ {
+  "name": "Anand Rathi Wealth",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 40631.26,
+  "sector": "Capital Markets",
+  "industry": "Financial Products Distributor",
+  "pe": 89.1
+ },
+ {
+  "name": "Manappuram Finance",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 24883.02,
+  "sector": "Finance",
+  "industry": "Non Banking Financial Company (NBFC)",
+  "pe": 12.9
+ },
+ {
+  "name": "ITI Ltd",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": null,
+  "sector": null,
+  "industry": null,
+  "pe": null
+ },
+ {
+  "name": "Inventurus Knowledge Solutions (IKS Health)",
+  "tier": "Smallcap",
+  "verdict": "GREEN",
+  "marketCapCr": null,
+  "sector": null,
+  "industry": null,
+  "pe": null
+ },
+ {
+  "name": "NBCC (India)",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 19982.7,
+  "sector": "Construction",
+  "industry": "Civil Construction",
+  "pe": 27.1
+ },
+ {
+  "name": "PNB Housing Finance",
+  "tier": "Smallcap",
+  "verdict": "GREEN",
+  "marketCapCr": 29495.62,
+  "sector": "Finance",
+  "industry": "Housing Finance Company",
+  "pe": 12.6
+ },
+ {
+  "name": "Data Patterns",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 26262.08,
+  "sector": "Aerospace & Defense",
+  "industry": "Aerospace & Defense",
+  "pe": 108.1
+ },
+ {
+  "name": "Force Motors",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 32094.82,
+  "sector": "Automobiles",
+  "industry": "Passenger Cars & Utility Vehicles",
+  "pe": 31.1
+ },
+ {
+  "name": "Indraprastha Gas",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 21196.39,
+  "sector": "Gas",
+  "industry": "LPG/CNG/PNG/LNG Supplier",
+  "pe": 21.1
+ },
+ {
+  "name": "CreditAccess Grameen",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 15498.63,
+  "sector": "Finance",
+  "industry": "Microfinance Institutions",
+  "pe": 9.7
+ },
+ {
+  "name": "Neuland Laboratories",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 28135.75,
+  "sector": "Pharmaceuticals & Biotechnology",
+  "industry": "Pharmaceuticals",
+  "pe": 62.3
+ },
+ {
+  "name": "Piramal Pharma",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 34628.37,
+  "sector": "Pharmaceuticals & Biotechnology",
+  "industry": "Pharmaceuticals",
+  "pe": 307.4
+ },
+ {
+  "name": "HBL Engineering",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 20635.78,
+  "sector": "Industrial Products",
+  "industry": "Other Industrial Products",
+  "pe": 35.7
+ },
+ {
+  "name": "IIFL Finance",
+  "tier": "Smallcap",
+  "verdict": "GREEN",
+  "marketCapCr": 22980.02,
+  "sector": "Finance",
+  "industry": "Non Banking Financial Company (NBFC)",
+  "pe": 9.2
+ },
+ {
+  "name": "Redington",
+  "tier": "Smallcap",
+  "verdict": "GREEN",
+  "marketCapCr": 24297.55,
+  "sector": "Commercial Services & Supplies",
+  "industry": "Trading & Distributors",
+  "pe": 12.1
+ },
+ {
+  "name": "The Ramco Cements",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": null,
+  "sector": "Cement & Cement Products",
+  "industry": "Cement & Cement Products",
+  "pe": 123.4
+ },
+ {
+  "name": "Triveni Turbine",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 14584.37,
+  "sector": "Electrical Equipment",
+  "industry": "Heavy Electrical Equipment",
+  "pe": 47.3
+ },
+ {
+  "name": "Great Eastern Shipping",
+  "tier": "Smallcap",
+  "verdict": "GREEN (cyclical)",
+  "marketCapCr": 23350.03,
+  "sector": "Transport Services",
+  "industry": "Shipping",
+  "pe": 5.1
+ },
+ {
+  "name": "Capri Global Capital",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 24007.35,
+  "sector": "Finance",
+  "industry": "Non Banking Financial Company (NBFC)",
+  "pe": 18.2
+ },
+ {
+  "name": "Affle India (Affle 3i)",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": null,
+  "sector": null,
+  "industry": null,
+  "pe": null
+ },
+ {
+  "name": "Aptus Value Housing Finance",
+  "tier": "Smallcap",
+  "verdict": "GREEN",
+  "marketCapCr": 8469.64,
+  "sector": "Finance",
+  "industry": "Housing Finance Company",
+  "pe": 8.3
+ },
+ {
+  "name": "Syngene International",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 17936.23,
+  "sector": "Healthcare Services",
+  "industry": "Healthcare Research, Analytics & Technology",
+  "pe": 67.3
+ },
+ {
+  "name": "Brigade Enterprises",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 19498.48,
+  "sector": "Realty",
+  "industry": "Residential, Commercial Projects",
+  "pe": 27.2
+ },
+ {
+  "name": "Castrol India",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 18995.05,
+  "sector": "Petroleum Products",
+  "industry": "Lubricants",
+  "pe": 18.6
+ },
+ {
+  "name": "Tata Chemicals",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 18022.73,
+  "sector": "Chemicals & Petrochemicals",
+  "industry": "Commodity Chemicals",
+  "pe": 64.4
+ },
+ {
+  "name": "KFin Technologies",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": null,
+  "sector": "Capital Markets",
+  "industry": "Depositories, Clearing Houses and Other Intermediaries",
+  "pe": 47.7
+ },
+ {
+  "name": "JBM Auto",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": null,
+  "sector": "Auto Components",
+  "industry": "Auto Components & Equipments",
+  "pe": 46.7
+ },
+ {
+  "name": "PG Electroplast",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 15827.56,
+  "sector": "Consumer Durables",
+  "industry": "Consumer Electronics",
+  "pe": 72.8
+ },
+ {
+  "name": "City Union Bank",
+  "tier": "Smallcap",
+  "verdict": "GREEN",
+  "marketCapCr": 20311.14,
+  "sector": "Banks",
+  "industry": "Private Sector Bank",
+  "pe": 13.6
+ },
+ {
+  "name": "Firstsource Solutions",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 20589.11,
+  "sector": "Commercial Services & Supplies",
+  "industry": "Business Process Outsourcing (BPO)/ Knowledge Process Outsourcing (KPO)",
+  "pe": 24.5
+ },
+ {
+  "name": "Sarda Energy & Minerals",
+  "tier": "Smallcap",
+  "verdict": "GREEN",
+  "marketCapCr": 15716.21,
+  "sector": "Ferrous Metals",
+  "industry": "Iron & Steel",
+  "pe": 14.2
+ },
+ {
+  "name": "Jyoti CNC Automation",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 27147.5,
+  "sector": "Industrial Manufacturing",
+  "industry": "Industrial Products",
+  "pe": 87.9
+ },
+ {
+  "name": "Amara Raja Energy & Mobility",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 13103.7,
+  "sector": "Auto Components",
+  "industry": "Auto Components & Equipments",
+  "pe": 18.8
+ },
+ {
+  "name": "Natco Pharma",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 14560.74,
+  "sector": "Pharmaceuticals & Biotechnology",
+  "industry": "Pharmaceuticals",
+  "pe": 19.1
+ },
+ {
+  "name": "Crompton Greaves Consumer",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": null,
+  "sector": "Consumer Durables",
+  "industry": "Household Appliances",
+  "pe": 26.8
+ },
+ {
+  "name": "Devyani International",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 15867.21,
+  "sector": "Leisure Services",
+  "industry": "Restaurants",
+  "pe": 1350.8
+ },
+ {
+  "name": "BEML",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 19592.35,
+  "sector": "Agricultural, Commercial & Construction Vehicles",
+  "industry": "Construction Vehicles",
+  "pe": 120
+ },
+ {
+  "name": "JM Financial",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 10610.93,
+  "sector": "Finance",
+  "industry": "Holding Company",
+  "pe": 10.2
+ },
+ {
+  "name": "IFCI",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 14737.9,
+  "sector": "Finance",
+  "industry": "Financial Institution",
+  "pe": 40.1
+ },
+ {
+  "name": "Deepak Fertilisers",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": null,
+  "sector": "Chemicals & Petrochemicals",
+  "industry": "Commodity Chemicals",
+  "pe": 15.8
+ },
+ {
+  "name": "Ola Electric Mobility",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 15445,
+  "sector": "Automobiles",
+  "industry": "2/3 Wheelers",
+  "pe": 11668.7
+ },
+ {
+  "name": "Chambal Fertilisers",
+  "tier": "Smallcap",
+  "verdict": "GREEN",
+  "marketCapCr": null,
+  "sector": "Fertilizers & Agrochemicals",
+  "industry": "Fertilizers",
+  "pe": 7.3
+ },
+ {
+  "name": "Gujarat Mineral Development Corp",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": null,
+  "sector": "Minerals & Mining",
+  "industry": "Industrial Minerals",
+  "pe": 22.2
+ },
+ {
+  "name": "Anant Raj",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 16154.89,
+  "sector": "Realty",
+  "industry": "Residential, Commercial Projects",
+  "pe": 27
+ },
+ {
+  "name": "Sagility India",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": null,
+  "sector": null,
+  "industry": null,
+  "pe": null
+ },
+ {
+  "name": "Pine Labs",
+  "tier": "Smallcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 19177.12,
+  "sector": "Financial Technology (Fintech)",
+  "industry": "Financial Technology (Fintech)",
+  "pe": 118.3
+ },
+ {
+  "name": "KEC International",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 8293.64,
+  "sector": "Construction",
+  "industry": "Civil Construction",
+  "pe": 17.7
+ },
+ {
+  "name": "Zensar Technologies",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 13493.25,
+  "sector": "IT - Software",
+  "industry": "Computers - Software & Consulting",
+  "pe": 16.7
+ },
+ {
+  "name": "Whirlpool of India",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 10370.66,
+  "sector": "Consumer Durables",
+  "industry": "Household Appliances",
+  "pe": 39.5
+ },
+ {
+  "name": "Ircon International",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": null,
+  "sector": "Construction",
+  "industry": "Civil Construction",
+  "pe": 20.7
+ },
+ {
+  "name": "Cohance Lifesciences",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 21928.56,
+  "sector": "Pharmaceuticals & Biotechnology",
+  "industry": "Pharmaceuticals",
+  "pe": 157.9
+ },
+ {
+  "name": "Aarti Industries",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 16373.02,
+  "sector": "Chemicals & Petrochemicals",
+  "industry": "Specialty Chemicals",
+  "pe": 26.5
+ },
+ {
+  "name": "Inox Wind",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 8744.88,
+  "sector": "Electrical Equipment",
+  "industry": "Heavy Electrical Equipment",
+  "pe": 28.0
+ },
+ {
+  "name": "JSW Cement",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 16894.07,
+  "sector": "Cement & Cement Products",
+  "industry": "Cement & Cement Products",
+  "pe": 21.6
+ },
+ {
+  "name": "Brainbees Solutions (FirstCry)",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": null,
+  "sector": null,
+  "industry": null,
+  "pe": null
+ },
+ {
+  "name": "Afcons Infrastructure",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 8419.98,
+  "sector": "Construction",
+  "industry": "Civil Construction",
+  "pe": 56.5
+ },
+ {
+  "name": "Signatureglobal (India)",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 12122.38,
+  "sector": "Realty",
+  "industry": "Residential, Commercial Projects",
+  "pe": 118.6
+ },
+ {
+  "name": "BLS International Services",
+  "tier": "Smallcap",
+  "verdict": "GREEN",
+  "marketCapCr": 9737.29,
+  "sector": "Leisure Services",
+  "industry": "Tour, Travel Related Services",
+  "pe": 13.6
+ },
+ {
+  "name": "Reliance Power",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 6811.61,
+  "sector": "Power",
+  "industry": "Power Generation",
+  "pe": 39.7
+ },
+ {
+  "name": "Swan Corp",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 8405.71,
+  "sector": "Chemicals & Petrochemicals",
+  "industry": "Petrochemicals",
+  "pe": 11.5
+ },
+ {
+  "name": "Indian Overseas Bank",
+  "tier": "Smallcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 60061.84,
+  "sector": "Banks",
+  "industry": "Public Sector Bank",
+  "pe": 9.0
+ },
+ {
+  "name": "RBL Bank Ltd",
+  "tier": "Smallcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": null,
+  "sector": null,
+  "industry": null,
+  "pe": null
+ },
+ {
+  "name": "Fertilisers & Chemicals Travancore Ltd (FACT)",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": null,
+  "sector": null,
+  "industry": null,
+  "pe": null
+ },
+ {
+  "name": "Aditya Infotech Ltd",
+  "tier": "Smallcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": null,
+  "sector": null,
+  "industry": null,
+  "pe": null
+ },
+ {
+  "name": "Emcure Pharmaceuticals Ltd",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": null,
+  "sector": null,
+  "industry": null,
+  "pe": null
+ },
+ {
+  "name": "Krishna Institute of Medical Sciences Ltd (KIMS)",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": null,
+  "sector": null,
+  "industry": null,
+  "pe": null
+ },
+ {
+  "name": "Aegis Vopak Terminals Ltd",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 34674.59,
+  "sector": "Oil",
+  "industry": "Oil Storage & Transportation",
+  "pe": 114.0
+ },
+ {
+  "name": "UCO Bank",
+  "tier": "Smallcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 30632.08,
+  "sector": "Banks",
+  "industry": "Public Sector Bank",
+  "pe": 12.4
+ },
+ {
+  "name": "Schneider Electric Infrastructure Ltd",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": null,
+  "sector": null,
+  "industry": null,
+  "pe": null
+ },
+ {
+  "name": "Kirloskar Oil Engines Ltd",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 23783.57,
+  "sector": "Industrial Products",
+  "industry": "Compressors, Pumps & Diesel Engines",
+  "pe": 44.2
+ },
+ {
+  "name": "HFCL Ltd",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 27948.8,
+  "sector": "Telecom - Services",
+  "industry": "Telecom - Infrastructure",
+  "pe": 32.2
+ },
+ {
+  "name": "Aditya Birla Sun Life AMC Ltd",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 26048.7,
+  "sector": "Capital Markets",
+  "industry": "Asset Management Company",
+  "pe": 26.2
+ },
+ {
+  "name": "Shyam Metalics and Energy Ltd",
+  "tier": "Smallcap",
+  "verdict": "GREEN",
+  "marketCapCr": 37606.46,
+  "sector": "Industrial Products",
+  "industry": "Iron & Steel Products",
+  "pe": 27.8
+ },
+ {
+  "name": "RR Kabel Ltd",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": null,
+  "sector": null,
+  "industry": null,
+  "pe": null
+ },
+ {
+  "name": "Central Bank of India",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 32232.04,
+  "sector": "Banks",
+  "industry": "Public Sector Bank",
+  "pe": 6.7
+ },
+ {
+  "name": "Acutaas Chemicals Ltd",
+  "tier": "Smallcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 35009.29,
+  "sector": "Pharmaceuticals & Biotechnology",
+  "industry": "Pharmaceuticals",
+  "pe": 79.2
+ },
+ {
+  "name": "PTC Industries Ltd",
+  "tier": "Smallcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 37458.99,
+  "sector": "Industrial Products",
+  "industry": "Castings & Forgings",
+  "pe": 281.1
+ },
+ {
+  "name": "Motherson Sumi Wiring India Ltd",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 27249.5,
+  "sector": "Auto Components",
+  "industry": "Auto Components & Equipments",
+  "pe": 39.8
+ },
+ {
+  "name": "ZF Commercial Vehicle Control Systems India Ltd",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": null,
+  "sector": "Auto Components",
+  "industry": "Auto Components & Equipments",
+  "pe": 44.9
+ },
+ {
+  "name": "Sumitomo Chemical India Ltd",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 17682.24,
+  "sector": "Fertilizers & Agrochemicals",
+  "industry": "Pesticides & Agrochemicals",
+  "pe": 32.1
+ },
+ {
+  "name": "ACME Solar Holdings Ltd",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": null,
+  "sector": "Power",
+  "industry": "Power Generation",
+  "pe": 37.8
+ },
+ {
+  "name": "Gillette India Ltd",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 24014.58,
+  "sector": "Personal Products",
+  "industry": "Personal Care",
+  "pe": 35.2
+ },
+ {
+  "name": "Syrma SGS Technology Ltd",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 31604.92,
+  "sector": "Industrial Manufacturing",
+  "industry": "Industrial Products",
+  "pe": 74.4
+ },
+ {
+  "name": "Craftsman Automation Ltd",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 35718.75,
+  "sector": "Auto Components",
+  "industry": "Auto Components & Equipments",
+  "pe": 67.1
+ },
+ {
+  "name": "Gabriel India Ltd",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 25901.78,
+  "sector": "Auto Components",
+  "industry": "Auto Components & Equipments",
+  "pe": 67.6
+ },
+ {
+  "name": "Go Digit General Insurance Ltd",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 22624.55,
+  "sector": "Insurance",
+  "industry": "General Insurance",
+  "pe": 27.8
+ },
+ {
+  "name": "IRB Infrastructure Developers Ltd",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": null,
+  "sector": "Construction",
+  "industry": "Civil Construction",
+  "pe": 17.6
+ },
+ {
+  "name": "Timken India Ltd",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 22626.47,
+  "sector": "Industrial Products",
+  "industry": "Abrasives & Bearings",
+  "pe": 49.6
+ },
+ {
+  "name": "EMMVEE Photovoltaic Power Ltd",
+  "tier": "Smallcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 18102.24,
+  "sector": "Electrical Equipment",
+  "industry": "Other Electrical Equipment",
+  "pe": 12.7
+ },
+ {
+  "name": "Cemindia Projects Ltd (ITD Cementation)",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": null,
+  "sector": null,
+  "industry": null,
+  "pe": null
+ },
+ {
+  "name": "Asahi India Glass Ltd",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 31225.24,
+  "sector": "Auto Components",
+  "industry": "Auto Components & Equipments",
+  "pe": 55.9
+ },
+ {
+  "name": "Deepak Nitrite Ltd",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 21917.58,
+  "sector": "Chemicals & Petrochemicals",
+  "industry": "Specialty Chemicals",
+  "pe": 20.5
+ },
+ {
+  "name": "Prime Focus Ltd",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 18970.93,
+  "sector": "Entertainment",
+  "industry": "Media & Entertainment",
+  "pe": 84.2
+ },
+ {
+  "name": "Kalpataru Projects International Ltd",
+  "tier": "Smallcap",
+  "verdict": "GREEN",
+  "marketCapCr": 22248.62,
+  "sector": "Construction",
+  "industry": "Civil Construction",
+  "pe": 19.2
+ },
+ {
+  "name": "Belrise Industries Ltd",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 22842.33,
+  "sector": "Auto Components",
+  "industry": "Auto Components & Equipments",
+  "pe": 41.7
+ },
+ {
+  "name": "Aadhar Housing Finance Ltd",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 18407.02,
+  "sector": "Finance",
+  "industry": "Housing Finance Company",
+  "pe": 15.4
+ },
+ {
+  "name": "CESC Ltd",
+  "tier": "Smallcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 16576.26,
+  "sector": "Power",
+  "industry": "Integrated Power Utilities",
+  "pe": 10.7
+ },
+ {
+  "name": "Kaynes Technology India Ltd",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 18055.78,
+  "sector": "Industrial Manufacturing",
+  "industry": "Industrial Products",
+  "pe": 68.2
+ },
+ {
+  "name": "Pfizer Ltd",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": null,
+  "sector": null,
+  "industry": null,
+  "pe": null
+ },
+ {
+  "name": "Granules India Ltd",
+  "tier": "Smallcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 20468.72,
+  "sector": "Pharmaceuticals & Biotechnology",
+  "industry": "Pharmaceuticals",
+  "pe": 32.1
+ },
+ {
+  "name": "EIH Ltd",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 22638.18,
+  "sector": "Leisure Services",
+  "industry": "Hotels & Resorts",
+  "pe": 30.1
+ },
+ {
+  "name": "Carborundum Universal Ltd",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 20680.51,
+  "sector": "Industrial Products",
+  "industry": "Abrasives & Bearings",
+  "pe": 93.0
+ },
+ {
+  "name": "Urban Company Ltd",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 29278.3,
+  "sector": "Retailing",
+  "industry": "E-Retail/ E-Commerce",
+  "pe": 94.6
+ },
+ {
+  "name": "Eris Lifesciences Ltd",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 17308.62,
+  "sector": "Pharmaceuticals & Biotechnology",
+  "industry": "Pharmaceuticals",
+  "pe": 23.1
+ },
+ {
+  "name": "Sun TV Network Ltd",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 23662.45,
+  "sector": "Entertainment",
+  "industry": "TV Broadcasting & Software Production",
+  "pe": 14.9
+ },
+ {
+  "name": "Kajaria Ceramics Ltd",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 18011.66,
+  "sector": "Consumer Durables",
+  "industry": "Ceramics",
+  "pe": 27.9
+ },
+ {
+  "name": "The Jammu and Kashmir Bank Ltd",
+  "tier": "Smallcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": null,
+  "sector": "Banks",
+  "industry": "Private Sector Bank",
+  "pe": 6.7
+ },
+ {
+  "name": "OneSource Specialty Pharma Ltd",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 16168.88,
+  "sector": "Pharmaceuticals & Biotechnology",
+  "industry": "Pharmaceuticals",
+  "pe": 1415.1
+ },
+ {
+  "name": "Bayer CropScience Ltd",
+  "tier": "Smallcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 15012.83,
+  "sector": "Fertilizers & Agrochemicals",
+  "industry": "Pesticides & Agrochemicals",
+  "pe": 305.1
+ },
+ {
+  "name": "Computer Age Management Services Ltd (CAMS)",
+  "tier": "Smallcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 18134.54,
+  "sector": "Capital Markets",
+  "industry": "Depositories, Clearing Houses and Other Intermediaries",
+  "pe": 35.4
+ },
+ {
+  "name": "Atul Ltd",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 14840.99,
+  "sector": "Chemicals & Petrochemicals",
+  "industry": "Specialty Chemicals",
+  "pe": 19.3
+ },
+ {
+  "name": "Caplin Point Laboratories Ltd",
+  "tier": "Smallcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 15714.99,
+  "sector": "Pharmaceuticals & Biotechnology",
+  "industry": "Pharmaceuticals",
+  "pe": 22.9
+ },
+ {
+  "name": "Sammaan Capital Ltd",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 14960.68,
+  "sector": "Finance",
+  "industry": "Housing Finance Company",
+  "pe": 12.9
+ },
+ {
+  "name": "Elgi Equipments Ltd",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 17824.55,
+  "sector": "Industrial Products",
+  "industry": "Compressors, Pumps & Diesel Engines",
+  "pe": 37.7
+ },
+ {
+  "name": "Chennai Petroleum Corporation Ltd",
+  "tier": "Smallcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 17457.8,
+  "sector": "Petroleum Products",
+  "industry": "Refineries & Marketing",
+  "pe": 3.1
+ },
+ {
+  "name": "Zydus Wellness Ltd",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 13707.36,
+  "sector": "Food Products",
+  "industry": "Packaged Foods",
+  "pe": 54.5
+ },
+ {
+  "name": "Chalet Hotels Ltd",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 19167.72,
+  "sector": "Leisure Services",
+  "industry": "Hotels & Resorts",
+  "pe": 32.2
+ },
+ {
+  "name": "Emami Ltd",
+  "tier": "Smallcap",
+  "verdict": "GREEN",
+  "marketCapCr": 17976.04,
+  "sector": "Personal Products",
+  "industry": "Personal Care",
+  "pe": 23.6
+ },
+ {
+  "name": "Choice International Ltd",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 17149.35,
+  "sector": "Finance",
+  "industry": "Holding Company",
+  "pe": 71.7
+ },
+ {
+  "name": "Vardhman Textiles Ltd",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 15242.8,
+  "sector": "Textiles & Apparels",
+  "industry": "Other Textile Products",
+  "pe": 15.0
+ },
+ {
+  "name": "eClerx Services Ltd",
+  "tier": "Smallcap",
+  "verdict": "GREEN",
+  "marketCapCr": 14737.63,
+  "sector": "Commercial Services & Supplies",
+  "industry": "Business Process Outsourcing (BPO)/ Knowledge Process Outsourcing (KPO)",
+  "pe": 20.2
+ },
+ {
+  "name": "Allied Blenders and Distillers Ltd",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 22924.95,
+  "sector": "Beverages",
+  "industry": "Breweries & Distilleries",
+  "pe": 99.6
+ },
+ {
+  "name": "Travel Food Services Ltd",
+  "tier": "Smallcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 14854.76,
+  "sector": "Leisure Services",
+  "industry": "Restaurants",
+  "pe": 28.4
+ },
+ {
+  "name": "Poly Medicure Ltd",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 15651.56,
+  "sector": "Healthcare Equipment & Supplies",
+  "industry": "Medical Equipment & Supplies",
+  "pe": 49.7
+ },
+ {
+  "name": "Jindal Saw Ltd",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 15052.6,
+  "sector": "Industrial Products",
+  "industry": "Iron & Steel Products",
+  "pe": 27.5
+ },
+ {
+  "name": "Godawari Power & Ispat Ltd",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 14284.58,
+  "sector": "Industrial Products",
+  "industry": "Iron & Steel Products",
+  "pe": 18.9
+ },
+ {
+  "name": "Minda Corporation Ltd",
+  "tier": "Smallcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 17389.66,
+  "sector": "Auto Components",
+  "industry": "Auto Components & Equipments",
+  "pe": 38.7
+ },
+ {
+  "name": "Niva Bupa Health Insurance Company Ltd",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 13374.37,
+  "sector": "Insurance",
+  "industry": "General Insurance",
+  "pe": 38.9
+ },
+ {
+  "name": "Zen Technologies Ltd",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": null,
+  "sector": "Aerospace & Defense",
+  "industry": "Aerospace & Defense",
+  "pe": 84.7
+ },
+ {
+  "name": "Bikaji Foods International Ltd",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 12432.98,
+  "sector": "Food Products",
+  "industry": "Packaged Foods",
+  "pe": 50.1
+ },
+ {
+  "name": "Leela Palaces Hotels & Resorts Ltd (Schloss Bangalore)",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": null,
+  "sector": null,
+  "industry": null,
+  "pe": null
+ },
+ {
+  "name": "Five-Star Business Finance Ltd",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 10597.27,
+  "sector": "Finance",
+  "industry": "Non Banking Financial Company (NBFC)",
+  "pe": 9.4
+ },
+ {
+  "name": "CCL Products (India) Ltd",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": null,
+  "sector": null,
+  "industry": null,
+  "pe": null
+ },
+ {
+  "name": "Nava Ltd",
+  "tier": "Smallcap",
+  "verdict": "GREEN",
+  "marketCapCr": 15406.54,
+  "sector": "Power",
+  "industry": "Power Generation",
+  "pe": 16.3
+ },
+ {
+  "name": "CIE Automotive India Ltd",
+  "tier": "Smallcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 14857.72,
+  "sector": "Auto Components",
+  "industry": "Auto Components & Equipments",
+  "pe": 16.1
+ },
+ {
+  "name": "DCM Shriram Ltd",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 13643.47,
+  "sector": "Diversified",
+  "industry": "Diversified",
+  "pe": 10.4
+ },
+ {
+  "name": "TBO Tek Ltd",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": null,
+  "sector": "Leisure Services",
+  "industry": "Tour, Travel Related Services",
+  "pe": 58.1
+ },
+ {
+  "name": "Jubilant Pharmova Ltd",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 17626.54,
+  "sector": "Pharmaceuticals & Biotechnology",
+  "industry": "Pharmaceuticals",
+  "pe": 60.0
+ },
+ {
+  "name": "Welspun Living Ltd",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 26623.91,
+  "sector": "Textiles & Apparels",
+  "industry": "Other Textile Products",
+  "pe": 61.0
+ },
+ {
+  "name": "Finolex Cables Ltd",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 18246.01,
+  "sector": "Industrial Products",
+  "industry": "Cables - Electricals",
+  "pe": 20.1
+ },
+ {
+  "name": "Usha Martin Ltd",
+  "tier": "Smallcap",
+  "verdict": "GREEN",
+  "marketCapCr": 13375.12,
+  "sector": "Industrial Products",
+  "industry": "Iron & Steel Products",
+  "pe": 24.2
+ },
+ {
+  "name": "Rainbow Children's Medicare Ltd",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 13334.3,
+  "sector": "Healthcare Services",
+  "industry": "Hospital",
+  "pe": 45.4
+ },
+ {
+  "name": "International Gemmological Institute (India) Ltd",
+  "tier": "Smallcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": null,
+  "sector": null,
+  "industry": null,
+  "pe": null
+ },
+ {
+  "name": "Honasa Consumer Ltd (Mamaearth)",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 17131.88,
+  "sector": "Personal Products",
+  "industry": "Personal Care",
+  "pe": 60.0
+ },
+ {
+  "name": "Sobha Ltd",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 13868.59,
+  "sector": "Realty",
+  "industry": "Residential, Commercial Projects",
+  "pe": 72.8
+ },
+ {
+  "name": "Anupam Rasayan India Ltd",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 16240.73,
+  "sector": "Chemicals & Petrochemicals",
+  "industry": "Specialty Chemicals",
+  "pe": 90.0
+ },
+ {
+  "name": "Paradeep Phosphates Ltd",
+  "tier": "Smallcap",
+  "verdict": "GREEN",
+  "marketCapCr": 14362.85,
+  "sector": "Fertilizers & Agrochemicals",
+  "industry": "Fertilizers",
+  "pe": 16.5
+ },
+ {
+  "name": "Supreme Petrochem Ltd",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 12832.74,
+  "sector": "Chemicals & Petrochemicals",
+  "industry": "Petrochemicals",
+  "pe": 23.8
+ },
+ {
+  "name": "Vijaya Diagnostic Centre Ltd",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 16715.08,
+  "sector": "Healthcare Services",
+  "industry": "Healthcare Service Provider",
+  "pe": 81.5
+ },
+ {
+  "name": "EID Parry (India) Ltd",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": null,
+  "sector": "Food Products",
+  "industry": "Other Food Products",
+  "pe": 18.1
+ },
+ {
+  "name": "DOMS Industries Ltd",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": null,
+  "sector": "Household Products",
+  "industry": "Stationary",
+  "pe": 69.1
+ },
+ {
+  "name": "CEAT Ltd",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 15064.09,
+  "sector": "Auto Components",
+  "industry": "Tyres & Rubber Products",
+  "pe": 26.3
+ },
+ {
+  "name": "JSW Dulux Ltd (Akzo Nobel India)",
+  "tier": "Smallcap",
+  "verdict": "GREEN",
+  "marketCapCr": null,
+  "sector": null,
+  "industry": null,
+  "pe": null
+ },
+ {
+  "name": "Graphite India Ltd",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 16076.25,
+  "sector": "Industrial Products",
+  "industry": "Electrodes & Refractories",
+  "pe": 63.1
+ },
+ {
+  "name": "Gravita India Ltd",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 11025.13,
+  "sector": "Minerals & Mining",
+  "industry": "Industrial Minerals",
+  "pe": 27.7
+ },
+ {
+  "name": "Concord Biotech Ltd",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 6287.67,
+  "sector": "Pharmaceuticals & Biotechnology",
+  "industry": "Pharmaceuticals",
+  "pe": 43.7
+ },
+ {
+  "name": "LT Foods Ltd",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 14515.39,
+  "sector": "Agricultural Food & other Products",
+  "industry": "Other Agricultural Products",
+  "pe": 22.0
+ },
+ {
+  "name": "Balrampur Chini Mills Ltd",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 14781.25,
+  "sector": "Agricultural Food & other Products",
+  "industry": "Sugar",
+  "pe": 34.9
+ },
+ {
+  "name": "CarTrade Tech Ltd",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": null,
+  "sector": "Retailing",
+  "industry": "E-Retail/ E-Commerce",
+  "pe": 52.5
+ },
+ {
+  "name": "Shipping Corporation of India Ltd",
+  "tier": "Smallcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 11397.18,
+  "sector": "Transport Services",
+  "industry": "Shipping",
+  "pe": 5.7
+ },
+ {
+  "name": "Trident Ltd",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 13647.05,
+  "sector": "Textiles & Apparels",
+  "industry": "Other Textile Products",
+  "pe": 28.4
+ },
+ {
+  "name": "Nuvoco Vistas Corporation Ltd",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 13054.26,
+  "sector": "Cement & Cement Products",
+  "industry": "Cement & Cement Products",
+  "pe": 29.2
+ },
+ {
+  "name": "Engineers India Ltd",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 17310.91,
+  "sector": "Construction",
+  "industry": "Civil Construction",
+  "pe": 19.2
+ },
+ {
+  "name": "Gallantt Metal Ltd (Ispat)",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 13570.35,
+  "sector": "Industrial Products",
+  "industry": "Iron & Steel Products",
+  "pe": 33.2
+ },
+ {
+  "name": "The India Cements Ltd",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 8786.13,
+  "sector": "Cement & Cement Products",
+  "industry": "Cement & Cement Products",
+  "pe": 55.3
+ },
+ {
+  "name": "PCBL Ltd",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 10607.75,
+  "sector": "Chemicals & Petrochemicals",
+  "industry": "Carbon Black",
+  "pe": 38.2
+ },
+ {
+  "name": "HEG Ltd",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 4796.15,
+  "sector": "Industrial Products",
+  "industry": "Electrodes & Refractories",
+  "pe": 33.0
+ },
+ {
+  "name": "Action Construction Equipment Ltd",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 15831.66,
+  "sector": "Agricultural, Commercial & Construction Vehicles",
+  "industry": "Construction Vehicles",
+  "pe": 33.4
+ },
+ {
+  "name": "Home First Finance Company India Ltd",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 9755.69,
+  "sector": "Finance",
+  "industry": "Housing Finance Company",
+  "pe": 15.7
+ },
+ {
+  "name": "Indegene Ltd",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 16865.48,
+  "sector": "Healthcare Services",
+  "industry": "Healthcare Research, Analytics & Technology",
+  "pe": 39.4
+ },
+ {
+  "name": "Tega Industries Ltd",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 12081.39,
+  "sector": "Industrial Manufacturing",
+  "industry": "Industrial Products",
+  "pe": 85.6
+ },
+ {
+  "name": "Jain Resource Recycling Ltd",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 9727.69,
+  "sector": "Diversified Metals",
+  "industry": "Diversified Metals",
+  "pe": 27.4
+ },
+ {
+  "name": "Jaiprakash Power Ventures Ltd",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 8587.38,
+  "sector": "Power",
+  "industry": "Power Generation",
+  "pe": 7.2
+ },
+ {
+  "name": "Blue Dart Express Ltd",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 10713.19,
+  "sector": "Transport Services",
+  "industry": "Logistics Solution Provider",
+  "pe": 30.9
+ },
+ {
+  "name": "Jubilant Ingrevia Ltd",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 9245.23,
+  "sector": "Chemicals & Petrochemicals",
+  "industry": "Specialty Chemicals",
+  "pe": 25.6
+ },
+ {
+  "name": "Techno Electric & Engineering Company Ltd",
+  "tier": "Smallcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": null,
+  "sector": "Construction",
+  "industry": "Civil Construction",
+  "pe": 22.6
+ },
+ {
+  "name": "Aditya Birla Lifestyle Brands Ltd",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 9524.02,
+  "sector": "Retailing",
+  "industry": "Speciality Retail",
+  "pe": 39.1
+ },
+ {
+  "name": "UTI Asset Management Company Ltd",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 10773.04,
+  "sector": "Capital Markets",
+  "industry": "Asset Management Company",
+  "pe": 19.5
+ },
+ {
+  "name": "JK Tyre & Industries Ltd",
+  "tier": "Smallcap",
+  "verdict": "GREEN",
+  "marketCapCr": 10891.74,
+  "sector": "Auto Components",
+  "industry": "Tyres & Rubber Products",
+  "pe": 19.9
+ },
+ {
+  "name": "Indian Energy Exchange Ltd",
+  "tier": "Smallcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 9939.29,
+  "sector": "Capital Markets",
+  "industry": "Exchange and Data Platform",
+  "pe": 18.9
+ },
+ {
+  "name": "Titagarh Rail Systems Ltd",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 9775.97,
+  "sector": "Industrial Manufacturing",
+  "industry": "Railway Wagons",
+  "pe": 44.2
+ },
+ {
+  "name": "Olectra Greentech Ltd",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 8285.04,
+  "sector": "Automobiles",
+  "industry": "Passenger Cars & Utility Vehicles",
+  "pe": 45.8
+ },
+ {
+  "name": "Aavas Financiers Ltd",
+  "tier": "Smallcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": null,
+  "sector": "Finance",
+  "industry": "Housing Finance Company",
+  "pe": 17.9
+ },
+ {
+  "name": "Can Fin Homes Ltd",
+  "tier": "Smallcap",
+  "verdict": "GREEN",
+  "marketCapCr": 10243.5,
+  "sector": "Finance",
+  "industry": "Housing Finance Company",
+  "pe": 8.8
+ },
+ {
+  "name": "Blue Jet Healthcare Ltd",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 9444.86,
+  "sector": "Pharmaceuticals & Biotechnology",
+  "industry": "Pharmaceuticals",
+  "pe": 33.1
+ },
+ {
+  "name": "Mahanagar Gas Ltd",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 10794.03,
+  "sector": "Gas",
+  "industry": "LPG/CNG/PNG/LNG Supplier",
+  "pe": 15.8
+ },
+ {
+  "name": "Indiamart Intermesh Ltd",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 9117.84,
+  "sector": "Retailing",
+  "industry": "Internet & Catalogue Retail",
+  "pe": 18.1
+ },
+ {
+  "name": "Ramkrishna Forgings Ltd",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 15204.31,
+  "sector": "Auto Components",
+  "industry": "Auto Components & Equipments",
+  "pe": 79.9
+ },
+ {
+  "name": "Jupiter Wagons Ltd",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 8613.14,
+  "sector": "Industrial Manufacturing",
+  "industry": "Railway Wagons",
+  "pe": 50.3
+ },
+ {
+  "name": "PVR Inox Ltd",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 16169.6,
+  "sector": "Entertainment",
+  "industry": "Film Production, Distribution & Exhibition",
+  "pe": 33.4
+ },
+ {
+  "name": "Intellect Design Arena Ltd",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 7751.14,
+  "sector": "IT - Software",
+  "industry": "Computers - Software & Consulting",
+  "pe": 20.8
+ },
+ {
+  "name": "RITES Ltd",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": null,
+  "sector": "Construction",
+  "industry": "Civil Construction",
+  "pe": 21.3
+ },
+ {
+  "name": "SBFC Finance Ltd",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 8860.54,
+  "sector": "Finance",
+  "industry": "Non Banking Financial Company (NBFC)",
+  "pe": 25.7
+ },
+ {
+  "name": "Bombay Burmah Trading Corporation Ltd",
+  "tier": "Smallcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": null,
+  "sector": "Food Products",
+  "industry": "Packaged Foods",
+  "pe": 7.3
+ },
+ {
+  "name": "Zee Entertainment Enterprises Ltd",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 6506.58,
+  "sector": "Entertainment",
+  "industry": "TV Broadcasting & Software Production",
+  "pe": 36.4
+ },
+ {
+  "name": "Saregama India Ltd",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 11148.88,
+  "sector": "Entertainment",
+  "industry": "Media & Entertainment",
+  "pe": 44.6
+ },
+ {
+  "name": "Elecon Engineering Company Ltd",
+  "tier": "Smallcap",
+  "verdict": "GREEN",
+  "marketCapCr": 9883.18,
+  "sector": "Electrical Equipment",
+  "industry": "Heavy Electrical Equipment",
+  "pe": 31.6
+ },
+ {
+  "name": "MMTC Ltd",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 7963.87,
+  "sector": "Commercial Services & Supplies",
+  "industry": "Trading & Distributors",
+  "pe": 37.0
+ },
+ {
+  "name": "RailTel Corporation of India Ltd",
+  "tier": "Smallcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": null,
+  "sector": "Telecom - Services",
+  "industry": "Other Telecom Services",
+  "pe": 41.6
+ },
+ {
+  "name": "Transformers & Rectifiers (India) Ltd",
+  "tier": "Smallcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": null,
+  "sector": null,
+  "industry": null,
+  "pe": null
+ },
+ {
+  "name": "Bata India Ltd",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 7775.07,
+  "sector": "Consumer Durables",
+  "industry": "Footwear",
+  "pe": 45.0
+ },
+ {
+  "name": "Tejas Networks Ltd",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 7235.69,
+  "sector": "Telecom -  Equipment & Accessories",
+  "industry": "Telecom -  Equipment & Accessories",
+  "pe": 60.6
+ },
+ {
+  "name": "Cyient Ltd",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 15078.82,
+  "sector": "IT - Services",
+  "industry": "IT Enabled Services",
+  "pe": 38.9
+ },
+ {
+  "name": "Lemon Tree Hotels Ltd",
+  "tier": "Smallcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 9827.81,
+  "sector": "Leisure Services",
+  "industry": "Hotels & Resorts",
+  "pe": 36.9
+ },
+ {
+  "name": "NCC Ltd",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 7571.83,
+  "sector": "Construction",
+  "industry": "Civil Construction",
+  "pe": 10.1
+ },
+ {
+  "name": "RHI Magnesita India Ltd",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 7190.81,
+  "sector": "Industrial Products",
+  "industry": "Electrodes & Refractories",
+  "pe": 34.0
+ },
+ {
+  "name": "Sonata Software Ltd",
+  "tier": "Smallcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 6324.12,
+  "sector": "IT - Software",
+  "industry": "Computers - Software & Consulting",
+  "pe": 12.6
+ },
+ {
+  "name": "Birlasoft Ltd",
+  "tier": "Smallcap",
+  "verdict": "GREEN",
+  "marketCapCr": 8103.49,
+  "sector": "IT - Software",
+  "industry": "Computers - Software & Consulting",
+  "pe": 12.7
+ },
+ {
+  "name": "Tata Teleservices (Maharashtra) Ltd",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": null,
+  "sector": null,
+  "industry": null,
+  "pe": null
+ },
+ {
+  "name": "Clean Science and Technology Ltd",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": 7009.44,
+  "sector": "Chemicals & Petrochemicals",
+  "industry": "Specialty Chemicals",
+  "pe": 30.1
+ },
+ {
+  "name": "Newgen Software Technologies Ltd",
+  "tier": "Smallcap",
+  "verdict": "GREEN",
+  "marketCapCr": 5917.01,
+  "sector": "IT - Software",
+  "industry": "Computers - Software & Consulting",
+  "pe": 17.0
+ },
+ {
+  "name": "Aditya Birla Fashion and Retail Ltd",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 4439.98,
+  "sector": "Retailing",
+  "industry": "Speciality Retail",
+  "pe": 33.0
+ },
+ {
+  "name": "Latent View Analytics Ltd",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 4153.53,
+  "sector": "IT - Software",
+  "industry": "Computers - Software & Consulting",
+  "pe": 20.6
+ },
+ {
+  "name": "CE Info Systems Ltd (MapmyIndia)",
+  "tier": "Smallcap",
+  "verdict": "AMBER",
+  "marketCapCr": null,
+  "sector": "IT - Software",
+  "industry": "Software Products",
+  "pe": 28.2
+ },
+ {
+  "name": "Sapphire Foods India Ltd",
+  "tier": "Smallcap",
+  "verdict": "AVOID",
+  "marketCapCr": 6473.15,
+  "sector": "Leisure Services",
+  "industry": "Restaurants",
+  "pe": 501.3
+ },
+ {
+  "name": "Life Insurance Corporation of India",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 511629.07,
+  "sector": "Insurance",
+  "industry": "Life Insurance",
+  "pe": 8.3
+ },
+ {
+  "name": "Vodafone Idea Ltd",
+  "tier": "Midcap",
+  "verdict": "AVOID",
+  "marketCapCr": 126978.04,
+  "sector": "Telecom - Services",
+  "industry": "Telecom - Cellular & Fixed line services",
+  "pe": 86.3
+ },
+ {
+  "name": "Bharat Heavy Electricals Ltd (BHEL)",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 151121.54,
+  "sector": "Electrical Equipment",
+  "industry": "Heavy Electrical Equipment",
+  "pe": 52.5
+ },
+ {
+  "name": "BSE Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 166620.65,
+  "sector": "Capital Markets",
+  "industry": "Exchange and Data Platform",
+  "pe": 54.1
+ },
+ {
+  "name": "ABB Power Products & Systems India Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": null,
+  "sector": null,
+  "industry": null,
+  "pe": null
+ },
+ {
+  "name": "Polycab India Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 111662.46,
+  "sector": "Industrial Products",
+  "industry": "Cables - Electricals",
+  "pe": 35.5
+ },
+ {
+  "name": "Billionbrains Garage Ventures Ltd (Groww)",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 148119.61,
+  "sector": "Capital Markets",
+  "industry": "Stockbroking & Allied",
+  "pe": 55.0
+ },
+ {
+  "name": "GMR Airports Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 101894.12,
+  "sector": "Transport Infrastructure",
+  "industry": "Airport & Airport services",
+  "pe": 172.3
+ },
+ {
+  "name": "GE Vernova T&D India Ltd",
+  "tier": "Midcap",
+  "verdict": "AVOID",
+  "marketCapCr": 106259.31,
+  "sector": "Electrical Equipment",
+  "industry": "Heavy Electrical Equipment",
+  "pe": 372.0
+ },
+ {
+  "name": "Indian Bank",
+  "tier": "Midcap",
+  "verdict": "GREEN",
+  "marketCapCr": 125132.95,
+  "sector": "Banks",
+  "industry": "Public Sector Bank",
+  "pe": 9.5
+ },
+ {
+  "name": "Lupin Ltd",
+  "tier": "Midcap",
+  "verdict": "GREEN",
+  "marketCapCr": 95582.28,
+  "sector": "Pharmaceuticals & Biotechnology",
+  "industry": "Pharmaceuticals",
+  "pe": 16.9
+ },
+ {
+  "name": "Aditya Birla Capital Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 113161.42,
+  "sector": "Finance",
+  "industry": "Investment Company",
+  "pe": 25.4
+ },
+ {
+  "name": "Marico Ltd",
+  "tier": "Midcap",
+  "verdict": "AVOID",
+  "marketCapCr": 123277.37,
+  "sector": "Agricultural Food & other Products",
+  "industry": "Edible Oil",
+  "pe": 61.4
+ },
+ {
+  "name": "Indus Towers Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 98799.19,
+  "sector": "Telecom - Services",
+  "industry": "Telecom - Infrastructure",
+  "pe": 13.9
+ },
+ {
+  "name": "Lloyds Metals & Energy Ltd",
+  "tier": "Midcap",
+  "verdict": "GREEN",
+  "marketCapCr": 89550.49,
+  "sector": "Minerals & Mining",
+  "industry": "Industrial Minerals",
+  "pe": 17.0
+ },
+ {
+  "name": "Bharat Forge Ltd",
+  "tier": "Midcap",
+  "verdict": "AVOID",
+  "marketCapCr": 90918.11,
+  "sector": "Auto Components",
+  "industry": "Auto Components & Equipments",
+  "pe": 92.8
+ },
+ {
+  "name": "Mankind Pharma Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 113174.35,
+  "sector": "Pharmaceuticals & Biotechnology",
+  "industry": "Pharmaceuticals",
+  "pe": 48.6
+ },
+ {
+  "name": "Oracle Financial Services Software Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 82363.22,
+  "sector": "IT - Software",
+  "industry": "Software Products",
+  "pe": 23.1
+ },
+ {
+  "name": "JSW Energy Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 90574.04,
+  "sector": "Power",
+  "industry": "Power Generation",
+  "pe": 38.4
+ },
+ {
+  "name": "Hero MotoCorp Ltd",
+  "tier": "Midcap",
+  "verdict": "GREEN",
+  "marketCapCr": 110037.63,
+  "sector": "Automobiles",
+  "industry": "2/3 Wheelers",
+  "pe": 18.1
+ },
+ {
+  "name": "Lenskart Solutions Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 124316.16,
+  "sector": "Retailing",
+  "industry": "Speciality Retail",
+  "pe": 159.1
+ },
+ {
+  "name": "FSN E-Commerce Ventures Ltd (Nykaa)",
+  "tier": "Midcap",
+  "verdict": "AVOID",
+  "marketCapCr": null,
+  "sector": "Retailing",
+  "industry": "E-Retail/ E-Commerce",
+  "pe": 325.0
+ },
+ {
+  "name": "Ashok Leyland Ltd",
+  "tier": "Midcap",
+  "verdict": "GREEN",
+  "marketCapCr": 89282.59,
+  "sector": "Agricultural, Commercial & Construction Vehicles",
+  "industry": "Commercial Vehicles",
+  "pe": 23.6
+ },
+ {
+  "name": "Aurobindo Pharma Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 109609.49,
+  "sector": "Pharmaceuticals & Biotechnology",
+  "industry": "Pharmaceuticals",
+  "pe": 26.9
+ },
+ {
+  "name": "Dixon Technologies (India) Ltd",
+  "tier": "Midcap",
+  "verdict": "AVOID",
+  "marketCapCr": 76028.92,
+  "sector": "Consumer Durables",
+  "industry": "Consumer Electronics",
+  "pe": 49.0
+ },
+ {
+  "name": "One97 Communications Ltd (Paytm)",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 109285.06,
+  "sector": "Financial Technology (Fintech)",
+  "industry": "Financial Technology (Fintech)",
+  "pe": 130.7
+ },
+ {
+  "name": "The Federal Bank Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 85614.26,
+  "sector": "Banks",
+  "industry": "Private Sector Bank",
+  "pe": 16.5
+ },
+ {
+  "name": "SRF Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 79581.17,
+  "sector": "Chemicals & Petrochemicals",
+  "industry": "Commodity Chemicals",
+  "pe": 33.6
+ },
+ {
+  "name": "Hindustan Petroleum Corporation Ltd",
+  "tier": "Midcap",
+  "verdict": "GREEN",
+  "marketCapCr": null,
+  "sector": "Petroleum Products",
+  "industry": "Refineries & Marketing",
+  "pe": 58.3
+ },
+ {
+  "name": "Laurus Labs Ltd",
+  "tier": "Midcap",
+  "verdict": "AVOID",
+  "marketCapCr": 146856.87,
+  "sector": "Pharmaceuticals & Biotechnology",
+  "industry": "Pharmaceuticals",
+  "pe": 109.8
+ },
+ {
+  "name": "Persistent Systems Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 100486.75,
+  "sector": "IT - Software",
+  "industry": "Computers - Software & Consulting",
+  "pe": 56.4
+ },
+ {
+  "name": "Waaree Energies Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 68317.19,
+  "sector": "Electrical Equipment",
+  "industry": "Other Electrical Equipment",
+  "pe": 17.5
+ },
+ {
+  "name": "ICICI Lombard General Insurance Co Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": null,
+  "sector": "Insurance",
+  "industry": "General Insurance",
+  "pe": 32.9
+ },
+ {
+  "name": "Bharti Hexacom Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 74917.59,
+  "sector": "Telecom - Services",
+  "industry": "Telecom - Cellular & Fixed line services",
+  "pe": 37.8
+ },
+ {
+  "name": "IndusInd Bank Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 75966.2,
+  "sector": "Banks",
+  "industry": "Private Sector Bank",
+  "pe": 25.3
+ },
+ {
+  "name": "JSW Infrastructure Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 76773.55,
+  "sector": "Transport Infrastructure",
+  "industry": "Port & Port services",
+  "pe": 51.3
+ },
+ {
+  "name": "NHPC Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 77447.22,
+  "sector": "Power",
+  "industry": "Power Generation",
+  "pe": 17.9
+ },
+ {
+  "name": "Adani Total Gas Ltd",
+  "tier": "Midcap",
+  "verdict": "AVOID",
+  "marketCapCr": 59378.83,
+  "sector": "Gas",
+  "industry": "LPG/CNG/PNG/LNG Supplier",
+  "pe": 92.2
+ },
+ {
+  "name": "L&T Finance Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 67170.25,
+  "sector": "Finance",
+  "industry": "Non Banking Financial Company (NBFC)",
+  "pe": 19.5
+ },
+ {
+  "name": "NTPC Green Energy Ltd",
+  "tier": "Midcap",
+  "verdict": "AVOID",
+  "marketCapCr": 68345.96,
+  "sector": "Power",
+  "industry": "Power Generation",
+  "pe": 104.2
+ },
+ {
+  "name": "AU Small Finance Bank Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 71880.98,
+  "sector": "Banks",
+  "industry": "Other Bank",
+  "pe": 228.4
+ },
+ {
+  "name": "Info Edge (India) Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 82631.48,
+  "sector": "Retailing",
+  "industry": "Internet & Catalogue Retail",
+  "pe": 49.9
+ },
+ {
+  "name": "Swiggy Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 48581.52,
+  "sector": "Retailing",
+  "industry": "E-Retail/ E-Commerce",
+  "pe": 58.3
+ },
+ {
+  "name": "Nippon Life India Asset Management Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 64762.89,
+  "sector": "Capital Markets",
+  "industry": "Asset Management Company",
+  "pe": 38.5
+ },
+ {
+  "name": "Dabur India Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 71135.68,
+  "sector": "Personal Products",
+  "industry": "Personal Care",
+  "pe": 35.0
+ },
+ {
+  "name": "Havells India Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 69282.81,
+  "sector": "Consumer Durables",
+  "industry": "Consumer Electronics",
+  "pe": 40.7
+ },
+ {
+  "name": "Phoenix Mills Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": null,
+  "sector": "Realty",
+  "industry": "Residential, Commercial Projects",
+  "pe": 62.3
+ },
+ {
+  "name": "Yes Bank Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 56687.26,
+  "sector": "Banks",
+  "industry": "Private Sector Bank",
+  "pe": 13.5
+ },
+ {
+  "name": "NMDC Ltd",
+  "tier": "Midcap",
+  "verdict": "GREEN",
+  "marketCapCr": 58615.05,
+  "sector": "Minerals & Mining",
+  "industry": "Industrial Minerals",
+  "pe": 7.9
+ },
+ {
+  "name": "Prestige Estate Projects Ltd",
+  "tier": "Midcap",
+  "verdict": "AVOID",
+  "marketCapCr": null,
+  "sector": null,
+  "industry": null,
+  "pe": null
+ },
+ {
+  "name": "PB Fintech Ltd",
+  "tier": "Midcap",
+  "verdict": "AVOID",
+  "marketCapCr": 56675.5,
+  "sector": "Financial Technology (Fintech)",
+  "industry": "Financial Technology (Fintech)",
+  "pe": 71.1
+ },
+ {
+  "name": "ICICI Prudential Life Insurance Company Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": null,
+  "sector": "Insurance",
+  "industry": "Life Insurance",
+  "pe": 41.3
+ },
+ {
+  "name": "Bajaj Housing Finance Ltd",
+  "tier": "Midcap",
+  "verdict": "AVOID",
+  "marketCapCr": 64197.89,
+  "sector": "Finance",
+  "industry": "Housing Finance Company",
+  "pe": 22.8
+ },
+ {
+  "name": "Fortis Healthcare Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 65605.87,
+  "sector": "Healthcare Services",
+  "industry": "Hospital",
+  "pe": 61.1
+ },
+ {
+  "name": "Suzlon Energy Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 46460.09,
+  "sector": "Electrical Equipment",
+  "industry": "Heavy Electrical Equipment",
+  "pe": 20.5
+ },
+ {
+  "name": "Biocon Ltd",
+  "tier": "Midcap",
+  "verdict": "AVOID",
+  "marketCapCr": 66222.62,
+  "sector": "Pharmaceuticals & Biotechnology",
+  "industry": "Pharmaceuticals",
+  "pe": 97.3
+ },
+ {
+  "name": "Oil India Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 69537.48,
+  "sector": "Oil",
+  "industry": "Oil Exploration & Production",
+  "pe": 7.5
+ },
+ {
+  "name": "Multi Commodity Exchange of India Ltd",
+  "tier": "Midcap",
+  "verdict": "AVOID",
+  "marketCapCr": 104597.66,
+  "sector": "Capital Markets",
+  "industry": "Exchange and Data Platform",
+  "pe": 58.2
+ },
+ {
+  "name": "Torrent Power Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 59688.71,
+  "sector": "Power",
+  "industry": "Integrated Power Utilities",
+  "pe": 24.6
+ },
+ {
+  "name": "IDFC First Bank Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 71991.28,
+  "sector": "Banks",
+  "industry": "Private Sector Bank",
+  "pe": 24.1
+ },
+ {
+  "name": "Oberoi Realty Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 68753.87,
+  "sector": "Realty",
+  "industry": "Residential, Commercial Projects",
+  "pe": 25.9
+ },
+ {
+  "name": "Steel Authority of India Ltd (SAIL)",
+  "tier": "Midcap",
+  "verdict": "AVOID",
+  "marketCapCr": 64780.5,
+  "sector": "Ferrous Metals",
+  "industry": "Iron & Steel",
+  "pe": 10.8
+ },
+ {
+  "name": "Coforge Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 100325.92,
+  "sector": "IT - Software",
+  "industry": "Computers - Software & Consulting",
+  "pe": 46.3
+ },
+ {
+  "name": "UNO Minda Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 83155.2,
+  "sector": "Auto Components",
+  "industry": "Auto Components & Equipments",
+  "pe": 62.0
+ },
+ {
+  "name": "Alkem Laboratories Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 60752.77,
+  "sector": "Pharmaceuticals & Biotechnology",
+  "industry": "Pharmaceuticals",
+  "pe": 28.3
+ },
+ {
+  "name": "Bank of India",
+  "tier": "Midcap",
+  "verdict": "GREEN",
+  "marketCapCr": 81629.34,
+  "sector": "Banks",
+  "industry": "Public Sector Bank",
+  "pe": 6.5
+ },
+ {
+  "name": "Schaeffler India Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 57874.79,
+  "sector": "Auto Components",
+  "industry": "Auto Components & Equipments",
+  "pe": 43.7
+ },
+ {
+  "name": "General Insurance Corporation of India",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 59087.24,
+  "sector": "Insurance",
+  "industry": "General Insurance",
+  "pe": 6.6
+ },
+ {
+  "name": "Godrej Properties Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 55122.94,
+  "sector": "Realty",
+  "industry": "Residential, Commercial Projects",
+  "pe": 40.8
+ },
+ {
+  "name": "Glenmark Pharmaceuticals Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 85233.26,
+  "sector": "Pharmaceuticals & Biotechnology",
+  "industry": "Pharmaceuticals",
+  "pe": 42.1
+ },
+ {
+  "name": "National Aluminium Company Ltd (NALCO)",
+  "tier": "Midcap",
+  "verdict": "GREEN",
+  "marketCapCr": null,
+  "sector": "Non - Ferrous Metals",
+  "industry": "Aluminium",
+  "pe": 7.6
+ },
+ {
+  "name": "SBI Cards and Payment Services Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 53458.55,
+  "sector": "Finance",
+  "industry": "Non Banking Financial Company (NBFC)",
+  "pe": 20.5
+ },
+ {
+  "name": "Bank of Maharashtra",
+  "tier": "Midcap",
+  "verdict": "GREEN",
+  "marketCapCr": 82384.24,
+  "sector": "Banks",
+  "industry": "Public Sector Bank",
+  "pe": 10.3
+ },
+ {
+  "name": "Jindal Stainless Ltd",
+  "tier": "Midcap",
+  "verdict": "GREEN",
+  "marketCapCr": 57659.6,
+  "sector": "Ferrous Metals",
+  "industry": "Iron & Steel",
+  "pe": 17.4
+ },
+ {
+  "name": "Linde India Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 54726.63,
+  "sector": "Chemicals & Petrochemicals",
+  "industry": "Industrial Gases",
+  "pe": 110.5
+ },
+ {
+  "name": "Coromandel International Ltd",
+  "tier": "Midcap",
+  "verdict": "AVOID",
+  "marketCapCr": 58512.53,
+  "sector": "Fertilizers & Agrochemicals",
+  "industry": "Fertilizers",
+  "pe": 36.9
+ },
+ {
+  "name": "Abbott India Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 58218.92,
+  "sector": "Pharmaceuticals & Biotechnology",
+  "industry": "Pharmaceuticals",
+  "pe": 35.1
+ },
+ {
+  "name": "Kalyan Jewellers India Ltd",
+  "tier": "Midcap",
+  "verdict": "GREEN",
+  "marketCapCr": 71089.41,
+  "sector": "Consumer Durables",
+  "industry": "Gems, Jewellery And Watches",
+  "pe": 45.2
+ },
+ {
+  "name": "Motilal Oswal Financial Services Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 77163.63,
+  "sector": "Capital Markets",
+  "industry": "Stockbroking & Allied",
+  "pe": 29.0
+ },
+ {
+  "name": "Berger Paints India Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 51280.81,
+  "sector": "Consumer Durables",
+  "industry": "Paints",
+  "pe": 41.4
+ },
+ {
+  "name": "Tube Investments of India Ltd",
+  "tier": "Midcap",
+  "verdict": "AVOID",
+  "marketCapCr": 41489.32,
+  "sector": "Auto Components",
+  "industry": "Auto Components & Equipments",
+  "pe": 60.2
+ },
+ {
+  "name": "Thermax Ltd",
+  "tier": "Midcap",
+  "verdict": "AVOID",
+  "marketCapCr": 31912.32,
+  "sector": "Electrical Equipment",
+  "industry": "Heavy Electrical Equipment",
+  "pe": 58.4
+ },
+ {
+  "name": "Colgate-Palmolive (India) Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": null,
+  "sector": null,
+  "industry": null,
+  "pe": null
+ },
+ {
+  "name": "Apar Industries Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 61856.33,
+  "sector": "Electrical Equipment",
+  "industry": "Other Electrical Equipment",
+  "pe": 44.0
+ },
+ {
+  "name": "MRF Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 54844.14,
+  "sector": "Auto Components",
+  "industry": "Tyres & Rubber Products",
+  "pe": 23.6
+ },
+ {
+  "name": "Radico Khaitan Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 62083.42,
+  "sector": "Beverages",
+  "industry": "Breweries & Distilleries",
+  "pe": 77.5
+ },
+ {
+  "name": "Max Financial Services Ltd",
+  "tier": "Midcap",
+  "verdict": "AVOID",
+  "marketCapCr": 47606.85,
+  "sector": "Insurance",
+  "industry": "Life Insurance",
+  "pe": 257.7
+ },
+ {
+  "name": "UPL Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 45893.26,
+  "sector": "Fertilizers & Agrochemicals",
+  "industry": "Pesticides & Agrochemicals",
+  "pe": 24.0
+ },
+ {
+  "name": "Tata Communications Ltd",
+  "tier": "Midcap",
+  "verdict": "AVOID",
+  "marketCapCr": 49544.13,
+  "sector": "Telecom - Services",
+  "industry": "Telecom - Cellular & Fixed line services",
+  "pe": 40.8
+ },
+ {
+  "name": "Vishal Mega Mart Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 38930.76,
+  "sector": "Retailing",
+  "industry": "Diversified Retail",
+  "pe": 43.3
+ },
+ {
+  "name": "APL Apollo Tubes Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": null,
+  "sector": "Industrial Products",
+  "industry": "Iron & Steel Products",
+  "pe": 33.9
+ },
+ {
+  "name": "Premier Energies Ltd",
+  "tier": "Midcap",
+  "verdict": "GREEN",
+  "marketCapCr": 36969.81,
+  "sector": "Electrical Equipment",
+  "industry": "Other Electrical Equipment",
+  "pe": 20.9
+ },
+ {
+  "name": "Sundaram Finance Ltd",
+  "tier": "Midcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 46701.65,
+  "sector": "Finance",
+  "industry": "Non Banking Financial Company (NBFC)",
+  "pe": 20.4
+ },
+ {
+  "name": "Authum Investment & Infrastructure Ltd",
+  "tier": "Midcap",
+  "verdict": "AVOID",
+  "marketCapCr": 45487.09,
+  "sector": "Finance",
+  "industry": "Non Banking Financial Company (NBFC)",
+  "pe": 26.0
+ },
+ {
+  "name": "Ipca Laboratories Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 46384.23,
+  "sector": "Pharmaceuticals & Biotechnology",
+  "industry": "Pharmaceuticals",
+  "pe": 31.9
+ },
+ {
+  "name": "Rail Vikas Nigam Ltd (RVNL)",
+  "tier": "Midcap",
+  "verdict": "AVOID",
+  "marketCapCr": 39198.38,
+  "sector": "Construction",
+  "industry": "Civil Construction",
+  "pe": 42.5
+ },
+ {
+  "name": "KEI Industries Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 35859.78,
+  "sector": "Industrial Products",
+  "industry": "Cables - Electricals",
+  "pe": 34.1
+ },
+ {
+  "name": "Bharat Dynamics Ltd",
+  "tier": "Midcap",
+  "verdict": "AVOID",
+  "marketCapCr": 41865.11,
+  "sector": "Aerospace & Defense",
+  "industry": "Aerospace & Defense",
+  "pe": 85.8
+ },
+ {
+  "name": "Mphasis Ltd",
+  "tier": "Midcap",
+  "verdict": "GREEN",
+  "marketCapCr": 45993.97,
+  "sector": "IT - Software",
+  "industry": "Computers - Software & Consulting",
+  "pe": 22.6
+ },
+ {
+  "name": "Gujarat Fluorochemicals Ltd",
+  "tier": "Midcap",
+  "verdict": "AVOID",
+  "marketCapCr": 62153.74,
+  "sector": "Chemicals & Petrochemicals",
+  "industry": "Specialty Chemicals",
+  "pe": 91.3
+ },
+ {
+  "name": "360 One WAM Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 51353.17,
+  "sector": "Capital Markets",
+  "industry": "Stockbroking & Allied",
+  "pe": 43.9
+ },
+ {
+  "name": "Mahindra & Mahindra Financial Services Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": null,
+  "sector": "Finance",
+  "industry": "Non Banking Financial Company (NBFC)",
+  "pe": 10.4
+ },
+ {
+  "name": "Godrej Industries Ltd",
+  "tier": "Midcap",
+  "verdict": "AVOID",
+  "marketCapCr": 35423.74,
+  "sector": "Diversified",
+  "industry": "Diversified",
+  "pe": 23.4
+ },
+ {
+  "name": "Page Industries Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 35134.7,
+  "sector": "Textiles & Apparels",
+  "industry": "Garments & Apparels",
+  "pe": 44.5
+ },
+ {
+  "name": "Voltas Ltd",
+  "tier": "Midcap",
+  "verdict": "AVOID",
+  "marketCapCr": 40864.27,
+  "sector": "Consumer Durables",
+  "industry": "Household Appliances",
+  "pe": 84.1
+ },
+ {
+  "name": "Anthem Biosciences Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 57606.66,
+  "sector": "Pharmaceuticals & Biotechnology",
+  "industry": "Biotechnology",
+  "pe": 91.2
+ },
+ {
+  "name": "Supreme Industries Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 38603.47,
+  "sector": "Industrial Products",
+  "industry": "Plastic Products - Industrial",
+  "pe": 34.3
+ },
+ {
+  "name": "AIA Engineering Ltd",
+  "tier": "Midcap",
+  "verdict": "GREEN",
+  "marketCapCr": 29051.84,
+  "sector": "Industrial Products",
+  "industry": "Castings & Forgings",
+  "pe": 23.4
+ },
+ {
+  "name": "Ajanta Pharma Ltd",
+  "tier": "Midcap",
+  "verdict": "GREEN",
+  "marketCapCr": 41200.82,
+  "sector": "Pharmaceuticals & Biotechnology",
+  "industry": "Pharmaceuticals",
+  "pe": 32.7
+ },
+ {
+  "name": "JK Cement Ltd",
+  "tier": "Midcap",
+  "verdict": "AVOID",
+  "marketCapCr": null,
+  "sector": "Cement & Cement Products",
+  "industry": "Cement & Cement Products",
+  "pe": 39.3
+ },
+ {
+  "name": "GlaxoSmithKline Pharmaceuticals Ltd",
+  "tier": "Midcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 48734.03,
+  "sector": "Pharmaceuticals & Biotechnology",
+  "industry": "Pharmaceuticals",
+  "pe": 43.1
+ },
+ {
+  "name": "Petronet LNG Ltd",
+  "tier": "Midcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 51555,
+  "sector": "Gas",
+  "industry": "LPG/CNG/PNG/LNG Supplier",
+  "pe": 11.2
+ },
+ {
+  "name": "NLC India Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 31151.6,
+  "sector": "Power",
+  "industry": "Power Generation",
+  "pe": 7.9
+ },
+ {
+  "name": "Housing & Urban Development Corporation Ltd (HUDCO)",
+  "tier": "Midcap",
+  "verdict": "GREEN",
+  "marketCapCr": null,
+  "sector": "Finance",
+  "industry": "Financial Institution",
+  "pe": 6.7
+ },
+ {
+  "name": "Indian Railway Catering & Tourism Corporation Ltd (IRCTC)",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": null,
+  "sector": "Leisure Services",
+  "industry": "Tour, Travel Related Services",
+  "pe": 25.6
+ },
+ {
+  "name": "Balkrishna Industries Ltd",
+  "tier": "Midcap",
+  "verdict": "AVOID",
+  "marketCapCr": 45622.86,
+  "sector": "Auto Components",
+  "industry": "Tyres & Rubber Products",
+  "pe": 32.0
+ },
+ {
+  "name": "PI Industries Ltd",
+  "tier": "Midcap",
+  "verdict": "AVOID",
+  "marketCapCr": 20451.6,
+  "sector": "Fertilizers & Agrochemicals",
+  "industry": "Pesticides & Agrochemicals",
+  "pe": 25.8
+ },
+ {
+  "name": "3M India Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 31089.16,
+  "sector": "Diversified",
+  "industry": "Diversified",
+  "pe": 51.2
+ },
+ {
+  "name": "KPR Mill Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": null,
+  "sector": null,
+  "industry": null,
+  "pe": null
+ },
+ {
+  "name": "Endurance Technologies Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 38830.7,
+  "sector": "Auto Components",
+  "industry": "Auto Components & Equipments",
+  "pe": 38.6
+ },
+ {
+  "name": "Container Corporation of India Ltd (CONCOR)",
+  "tier": "Midcap",
+  "verdict": "AVOID",
+  "marketCapCr": 30845.52,
+  "sector": "Transport Services",
+  "industry": "Logistics Solution Provider",
+  "pe": 25.3
+ },
+ {
+  "name": "Astral Ltd",
+  "tier": "Midcap",
+  "verdict": "AVOID",
+  "marketCapCr": 32829.05,
+  "sector": "Industrial Products",
+  "industry": "Plastic Products - Industrial",
+  "pe": 55.5
+ },
+ {
+  "name": "Exide Industries Ltd",
+  "tier": "Midcap",
+  "verdict": "AVOID",
+  "marketCapCr": 32924.98,
+  "sector": "Auto Components",
+  "industry": "Auto Components & Equipments",
+  "pe": 31.4
+ },
+ {
+  "name": "Cochin Shipyard Ltd",
+  "tier": "Midcap",
+  "verdict": "AVOID",
+  "marketCapCr": 29583.43,
+  "sector": "Industrial Manufacturing",
+  "industry": "Ship Building & Allied Services",
+  "pe": 47.2
+ },
+ {
+  "name": "Patanjali Foods Ltd",
+  "tier": "Midcap",
+  "verdict": "AVOID",
+  "marketCapCr": 36429.87,
+  "sector": "Agricultural Food & other Products",
+  "industry": "Edible Oil",
+  "pe": 17.5
+ },
+ {
+  "name": "L&T Technology Services Ltd",
+  "tier": "Midcap",
+  "verdict": "GREEN",
+  "marketCapCr": 47324.32,
+  "sector": "IT - Services",
+  "industry": "IT Enabled Services",
+  "pe": 33.8
+ },
+ {
+  "name": "United Breweries Ltd",
+  "tier": "Midcap",
+  "verdict": "AVOID",
+  "marketCapCr": 34675.45,
+  "sector": "Beverages",
+  "industry": "Breweries & Distilleries",
+  "pe": 79.4
+ },
+ {
+  "name": "Global Health Ltd (Medanta)",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 39890.65,
+  "sector": "Healthcare Services",
+  "industry": "Hospital",
+  "pe": 61.5
+ },
+ {
+  "name": "Hexaware Technologies Ltd",
+  "tier": "Midcap",
+  "verdict": "GREEN",
+  "marketCapCr": 29915.34,
+  "sector": "IT - Software",
+  "industry": "Computers - Software & Consulting",
+  "pe": 19.6
+ },
+ {
+  "name": "Blue Star Ltd",
+  "tier": "Midcap",
+  "verdict": "AVOID",
+  "marketCapCr": 36393.81,
+  "sector": "Consumer Durables",
+  "industry": "Household Appliances",
+  "pe": 67.3
+ },
+ {
+  "name": "Honeywell Automation India Ltd",
+  "tier": "Midcap",
+  "verdict": "AVOID",
+  "marketCapCr": 25537.35,
+  "sector": "Industrial Manufacturing",
+  "industry": "Industrial Products",
+  "pe": 44.5
+ },
+ {
+  "name": "Dalmia Bharat Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 26137.52,
+  "sector": "Cement & Cement Products",
+  "industry": "Cement & Cement Products",
+  "pe": 26.8
+ },
+ {
+  "name": "Indian Renewable Energy Development Agency Ltd (IREDA)",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": null,
+  "sector": "Finance",
+  "industry": "Financial Institution",
+  "pe": 16.8
+ },
+ {
+  "name": "Tata Investment Corporation Ltd",
+  "tier": "Midcap",
+  "verdict": "AVOID",
+  "marketCapCr": 31770.71,
+  "sector": "Finance",
+  "industry": "Investment Company",
+  "pe": 79.7
+ },
+ {
+  "name": "Godfrey Phillips India Ltd",
+  "tier": "Midcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 27172.02,
+  "sector": "Cigarettes & Tobacco Products",
+  "industry": "Cigarettes & Tobacco Products",
+  "pe": 21.7
+ },
+ {
+  "name": "Escorts Kubota Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 28904.9,
+  "sector": "Agricultural, Commercial & Construction Vehicles",
+  "industry": "Tractors",
+  "pe": 21.2
+ },
+ {
+  "name": "CRISIL Ltd",
+  "tier": "Midcap",
+  "verdict": "GREEN",
+  "marketCapCr": null,
+  "sector": "Finance",
+  "industry": "Other Financial Services",
+  "pe": 31.6
+ },
+ {
+  "name": "LIC Housing Finance Ltd",
+  "tier": "Midcap",
+  "verdict": "GREEN",
+  "marketCapCr": 31609.37,
+  "sector": "Finance",
+  "industry": "Housing Finance Company",
+  "pe": 5.4
+ },
+ {
+  "name": "The New India Assurance Company Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": null,
+  "sector": "Insurance",
+  "industry": "General Insurance",
+  "pe": 34.2
+ },
+ {
+  "name": "Jubilant Foodworks Ltd",
+  "tier": "Midcap",
+  "verdict": "AVOID",
+  "marketCapCr": 27297.8,
+  "sector": "Leisure Services",
+  "industry": "Restaurants",
+  "pe": 70.9
+ },
+ {
+  "name": "Apollo Tyres Ltd",
+  "tier": "Midcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 28939.17,
+  "sector": "Auto Components",
+  "industry": "Tyres & Rubber Products",
+  "pe": 14.0
+ },
+ {
+  "name": "SJVN Ltd",
+  "tier": "Midcap",
+  "verdict": "AVOID",
+  "marketCapCr": 20827.91,
+  "sector": "Power",
+  "industry": "Power Generation",
+  "pe": 21.1
+ },
+ {
+  "name": "ACC Ltd",
+  "tier": "Midcap",
+  "verdict": "GREEN",
+  "marketCapCr": 22331.27,
+  "sector": "Cement & Cement Products",
+  "industry": "Cement & Cement Products",
+  "pe": 24.2
+ },
+ {
+  "name": "Adani Wilmar Ltd (AWL Agri)",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 21158.77,
+  "sector": "Agricultural Food & other Products",
+  "industry": "Edible Oil",
+  "pe": 18.0
+ },
+ {
+  "name": "Tata Elxsi Ltd",
+  "tier": "Midcap",
+  "verdict": "AMBER",
+  "marketCapCr": 24392.7,
+  "sector": "IT - Software",
+  "industry": "Computers - Software & Consulting",
+  "pe": 239.1
+ },
+ {
+  "name": "KPIT Technologies Ltd",
+  "tier": "Midcap",
+  "verdict": "AVOID",
+  "marketCapCr": 15345.2,
+  "sector": "IT - Software",
+  "industry": "Computers - Software & Consulting",
+  "pe": 26.6
+ },
+ {
+  "name": "Sterlite Technologies Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 30045.82,
+  "sector": "Telecom - Equipment & Accessories",
+  "industry": "Telecom - Equipment & Accessories",
+  "pe": 40.1
+ },
+ {
+  "name": "Cupid Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 62533.45,
+  "sector": "Personal Products",
+  "industry": "Personal Care",
+  "pe": 369.1
+ },
+ {
+  "name": "Rubicon Research Ltd",
+  "tier": "Microcap",
+  "verdict": "AMBER",
+  "marketCapCr": 32609.79,
+  "sector": "Pharmaceuticals & Biotechnology",
+  "industry": "Pharmaceuticals",
+  "pe": 101.0
+ },
+ {
+  "name": "Grindwell Norton Ltd",
+  "tier": "Microcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 19263.04,
+  "sector": "Industrial Products",
+  "industry": "Abrasives & Bearings",
+  "pe": 41.5
+ },
+ {
+  "name": "Thangamayil Jewellery Ltd",
+  "tier": "Microcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 11374.72,
+  "sector": "Consumer Durables",
+  "industry": "Gems, Jewellery And Watches",
+  "pe": 28.9
+ },
+ {
+  "name": "Sansera Engineering Ltd",
+  "tier": "Microcap",
+  "verdict": "AMBER",
+  "marketCapCr": 33749.52,
+  "sector": "Auto Components",
+  "industry": "Auto Components & Equipments",
+  "pe": 82.5
+ },
+ {
+  "name": "Aether Industries Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 25590.65,
+  "sector": "Chemicals & Petrochemicals",
+  "industry": "Specialty Chemicals",
+  "pe": 101.5
+ },
+ {
+  "name": "Shriram Pistons & Rings Ltd",
+  "tier": "Microcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": null,
+  "sector": null,
+  "industry": null,
+  "pe": null
+ },
+ {
+  "name": "Inox India Ltd",
+  "tier": "Microcap",
+  "verdict": "AMBER",
+  "marketCapCr": 21306.99,
+  "sector": "Industrial Products",
+  "industry": "Other Industrial Products",
+  "pe": 80.5
+ },
+ {
+  "name": "MTAR Technologies Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 21837.21,
+  "sector": "Electrical Equipment",
+  "industry": "Other Electrical Equipment",
+  "pe": 160.8
+ },
+ {
+  "name": "TD Power Systems Ltd",
+  "tier": "Microcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 20336.86,
+  "sector": "Electrical Equipment",
+  "industry": "Heavy Electrical Equipment",
+  "pe": 62.1
+ },
+ {
+  "name": "Century Plyboards (India) Ltd",
+  "tier": "Microcap",
+  "verdict": "AMBER",
+  "marketCapCr": 13536.01,
+  "sector": "Consumer Durables",
+  "industry": "Plywood Boards/ Laminates",
+  "pe": 41.1
+ },
+ {
+  "name": "Ratnamani Metals & Tubes Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": null,
+  "sector": "Industrial Products",
+  "industry": "Iron & Steel Products",
+  "pe": 38.1
+ },
+ {
+  "name": "Astra Microwave Products Ltd",
+  "tier": "Microcap",
+  "verdict": "AMBER",
+  "marketCapCr": 16836.9,
+  "sector": "Aerospace & Defense",
+  "industry": "Aerospace & Defense",
+  "pe": 80.0
+ },
+ {
+  "name": "Garware Hitech Films Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 6755.85,
+  "sector": "Textiles & Apparels",
+  "industry": "Other Textile Products",
+  "pe": 27.6
+ },
+ {
+  "name": "Kansai Nerolac Paints Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 15503.26,
+  "sector": "Consumer Durables",
+  "industry": "Paints",
+  "pe": 23.7
+ },
+ {
+  "name": "Alembic Pharmaceuticals Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 20190.9,
+  "sector": "Pharmaceuticals & Biotechnology",
+  "industry": "Pharmaceuticals",
+  "pe": 22.5
+ },
+ {
+  "name": "Azad Engineering Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 17477.74,
+  "sector": "Electrical Equipment",
+  "industry": "Heavy Electrical Equipment",
+  "pe": 127.5
+ },
+ {
+  "name": "Dr Agarwal's Health Care Ltd",
+  "tier": "Microcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 2811.06,
+  "sector": "Healthcare Services",
+  "industry": "Hospital",
+  "pe": 36.7
+ },
+ {
+  "name": "KSB Ltd",
+  "tier": "Microcap",
+  "verdict": "AMBER",
+  "marketCapCr": 11086.89,
+  "sector": "Industrial Products",
+  "industry": "Compressors, Pumps & Diesel Engines",
+  "pe": 43.4
+ },
+ {
+  "name": "Kirloskar Brothers Ltd",
+  "tier": "Microcap",
+  "verdict": "AMBER",
+  "marketCapCr": 12731.54,
+  "sector": "Industrial Products",
+  "industry": "Compressors, Pumps & Diesel Engines",
+  "pe": 31.1
+ },
+ {
+  "name": "Apollo Micro Systems Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 16121.85,
+  "sector": "Aerospace & Defense",
+  "industry": "Aerospace & Defense",
+  "pe": 116.2
+ },
+ {
+  "name": "Diamond Power Infrastructure Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 24980.68,
+  "sector": "Electrical Equipment",
+  "industry": "Other Electrical Equipment",
+  "pe": 90.2
+ },
+ {
+  "name": "Maharashtra Scooters Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 14370.36,
+  "sector": "Finance",
+  "industry": "Investment Company",
+  "pe": 48.1
+ },
+ {
+  "name": "Black Box Ltd",
+  "tier": "Microcap",
+  "verdict": "AMBER",
+  "marketCapCr": 19164.72,
+  "sector": "IT - Services",
+  "industry": "IT Enabled Services",
+  "pe": 63.4
+ },
+ {
+  "name": "Privi Speciality Chemicals Ltd",
+  "tier": "Microcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 15145.43,
+  "sector": "Chemicals & Petrochemicals",
+  "industry": "Specialty Chemicals",
+  "pe": 40.6
+ },
+ {
+  "name": "Shaily Engineering Plastics Ltd",
+  "tier": "Microcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 16197.99,
+  "sector": "Consumer Durables",
+  "industry": "Plastic Products - Consumer",
+  "pe": 86.8
+ },
+ {
+  "name": "Alivus Life Sciences Ltd",
+  "tier": "Microcap",
+  "verdict": "AMBER",
+  "marketCapCr": 17156.16,
+  "sector": "Pharmaceuticals & Biotechnology",
+  "industry": "Pharmaceuticals",
+  "pe": 48.6
+ },
+ {
+  "name": "Arvind Ltd",
+  "tier": "Microcap",
+  "verdict": "AMBER",
+  "marketCapCr": 14133.18,
+  "sector": "Textiles & Apparels",
+  "industry": "Garments & Apparels",
+  "pe": 30.7
+ },
+ {
+  "name": "Ujjivan Small Finance Bank Ltd",
+  "tier": "Microcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 10257.2,
+  "sector": "Banks",
+  "industry": "Other Bank",
+  "pe": 9.2
+ },
+ {
+  "name": "Avanti Feeds Ltd",
+  "tier": "Microcap",
+  "verdict": "AMBER",
+  "marketCapCr": 9832.16,
+  "sector": "Food Products",
+  "industry": "Animal Feed",
+  "pe": 21.1
+ },
+ {
+  "name": "VGuard Industries Ltd",
+  "tier": "Microcap",
+  "verdict": "AMBER",
+  "marketCapCr": null,
+  "sector": "Consumer Durables",
+  "industry": "Household Appliances",
+  "pe": 30.3
+ },
+ {
+  "name": "VA Tech Wabag Ltd",
+  "tier": "Microcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 11559.91,
+  "sector": "Other Utilities",
+  "industry": "Water Supply & Management",
+  "pe": 27.7
+ },
+ {
+  "name": "Tamilnad Mercantile Bank Ltd",
+  "tier": "Microcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 11645.25,
+  "sector": "Banks",
+  "industry": "Private Sector Bank",
+  "pe": 7.4
+ },
+ {
+  "name": "The South Indian Bank Ltd",
+  "tier": "Microcap",
+  "verdict": "GREEN",
+  "marketCapCr": 14785.96,
+  "sector": "Banks",
+  "industry": "Private Sector Bank",
+  "pe": 9.3
+ },
+ {
+  "name": "Corona Remedies Ltd",
+  "tier": "Microcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 16408.94,
+  "sector": "Pharmaceuticals & Biotechnology",
+  "industry": "Pharmaceuticals",
+  "pe": 74.6
+ },
+ {
+  "name": "Park Medi World Ltd",
+  "tier": "Microcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 10133.61,
+  "sector": "Healthcare Services",
+  "industry": "Hospital",
+  "pe": 39.8
+ },
+ {
+  "name": "Prudent Corporate Advisory Services Ltd",
+  "tier": "Microcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 11858.46,
+  "sector": "Capital Markets",
+  "industry": "Financial Products Distributor",
+  "pe": 44.9
+ },
+ {
+  "name": "Lloyds Enterprises Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 8823.48,
+  "sector": "Metals & Minerals Trading",
+  "industry": "Trading - Metals",
+  "pe": 84.9
+ },
+ {
+  "name": "Atlanta Electricals Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 10051.72,
+  "sector": "Electrical Equipment",
+  "industry": "Heavy Electrical Equipment",
+  "pe": 44.7
+ },
+ {
+  "name": "Shilpa Medicare Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 17596.42,
+  "sector": "Pharmaceuticals & Biotechnology",
+  "industry": "Pharmaceuticals",
+  "pe": 54.8
+ },
+ {
+  "name": "Metropolis Healthcare Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 12511.35,
+  "sector": "Healthcare Services",
+  "industry": "Healthcare Service Provider",
+  "pe": 54.5
+ },
+ {
+  "name": "Avalon Technologies Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 14189.42,
+  "sector": "Electrical Equipment",
+  "industry": "Other Electrical Equipment",
+  "pe": 95.5
+ },
+ {
+  "name": "BlueStone Jewellery and Lifestyle Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 10775.31,
+  "sector": "Consumer Durables",
+  "industry": "Gems, Jewellery And Watches",
+  "pe": 103.2
+ },
+ {
+  "name": "Nazara Technologies Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 14157.34,
+  "sector": "Entertainment",
+  "industry": "Digital Entertainment",
+  "pe": 13.5
+ },
+ {
+  "name": "Marksans Pharma Ltd",
+  "tier": "Microcap",
+  "verdict": "AMBER",
+  "marketCapCr": 13099.39,
+  "sector": "Pharmaceuticals & Biotechnology",
+  "industry": "Pharmaceuticals",
+  "pe": 23.4
+ },
+ {
+  "name": "Viyash Scientific Ltd",
+  "tier": "Microcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 10325.26,
+  "sector": "Pharmaceuticals & Biotechnology",
+  "industry": "Pharmaceuticals",
+  "pe": 42.7
+ },
+ {
+  "name": "Edelweiss Financial Services Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 11386.89,
+  "sector": "Finance",
+  "industry": "Holding Company",
+  "pe": 16.4
+ },
+ {
+  "name": "Akums Drugs and Pharmaceuticals Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 14151.32,
+  "sector": "Pharmaceuticals & Biotechnology",
+  "industry": "Pharmaceuticals",
+  "pe": 37.6
+ },
+ {
+  "name": "Tilaknagar Industries Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 13797.95,
+  "sector": "Beverages",
+  "industry": "Breweries & Distilleries",
+  "pe": 66.9
+ },
+ {
+  "name": "Godrej Agrovet Ltd",
+  "tier": "Microcap",
+  "verdict": "GREEN",
+  "marketCapCr": 11086,
+  "sector": "Food Products",
+  "industry": "Animal Feed",
+  "pe": 22.5
+ },
+ {
+  "name": "Sanofi Consumer Healthcare India Ltd",
+  "tier": "Microcap",
+  "verdict": "GREEN",
+  "marketCapCr": 8229.35,
+  "sector": "Pharmaceuticals & Biotechnology",
+  "industry": "Pharmaceuticals",
+  "pe": 29.6
+ },
+ {
+  "name": "IIFL Capital Services Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 10006.44,
+  "sector": "Capital Markets",
+  "industry": "Stockbroking & Allied",
+  "pe": 19.3
+ },
+ {
+  "name": "The Karnataka Bank Ltd",
+  "tier": "Microcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 11837.93,
+  "sector": "Banks",
+  "industry": "Private Sector Bank",
+  "pe": 7.6
+ },
+ {
+  "name": "RateGain Travel Technologies Ltd",
+  "tier": "Microcap",
+  "verdict": "AMBER",
+  "marketCapCr": null,
+  "sector": "IT - Software",
+  "industry": "Computers - Software & Consulting",
+  "pe": 26.9
+ },
+ {
+  "name": "Jupiter Life Line Hospitals Ltd",
+  "tier": "Microcap",
+  "verdict": "AMBER",
+  "marketCapCr": 9990.76,
+  "sector": "Healthcare Services",
+  "industry": "Hospital",
+  "pe": 52.6
+ },
+ {
+  "name": "Lumax Auto Technologies Ltd",
+  "tier": "Microcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": null,
+  "sector": "Auto Components",
+  "industry": "Auto Components & Equipments",
+  "pe": 44.2
+ },
+ {
+  "name": "Sky Gold Ltd",
+  "tier": "Microcap",
+  "verdict": "GREEN",
+  "marketCapCr": 13747.89,
+  "sector": "Consumer Durables",
+  "industry": "Gems, Jewellery And Watches",
+  "pe": 38.6
+ },
+ {
+  "name": "Healthcare Global Enterprises Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": null,
+  "sector": "Healthcare Services",
+  "industry": "Hospital",
+  "pe": 226.1
+ },
+ {
+  "name": "Manorama Industries Ltd",
+  "tier": "Microcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 11446.09,
+  "sector": "Food Products",
+  "industry": "Other Food Products",
+  "pe": 40.2
+ },
+ {
+  "name": "Zinka Logistics Solutions Ltd (BlackBuck)",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": null,
+  "sector": "Transport Services",
+  "industry": "Transport Related Services",
+  "pe": 52.1
+ },
+ {
+  "name": "Finolex Industries Ltd",
+  "tier": "Microcap",
+  "verdict": "AMBER",
+  "marketCapCr": 8727.35,
+  "sector": "Industrial Products",
+  "industry": "Plastic Products - Industrial",
+  "pe": 14.4
+ },
+ {
+  "name": "ASK Automotive Ltd",
+  "tier": "Microcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": null,
+  "sector": "Auto Components",
+  "industry": "Auto Components & Equipments",
+  "pe": 36.7
+ },
+ {
+  "name": "Time Technoplast Ltd",
+  "tier": "Microcap",
+  "verdict": "GREEN",
+  "marketCapCr": 9840.95,
+  "sector": "Industrial Products",
+  "industry": "Plastic Products - Industrial",
+  "pe": 19.1
+ },
+ {
+  "name": "Waaree Renewable Technologies Ltd",
+  "tier": "Microcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 7495.84,
+  "sector": "Electrical Equipment",
+  "industry": "Other Electrical Equipment",
+  "pe": 16.0
+ },
+ {
+  "name": "Relaxo Footwears Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 6344.81,
+  "sector": "Consumer Durables",
+  "industry": "Footwear",
+  "pe": 34.1
+ },
+ {
+  "name": "Kirloskar Pneumatic Company Ltd",
+  "tier": "Microcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 8625.31,
+  "sector": "Industrial Products",
+  "industry": "Compressors, Pumps & Diesel Engines",
+  "pe": 35.2
+ },
+ {
+  "name": "Varroc Engineering Ltd",
+  "tier": "Microcap",
+  "verdict": "AMBER",
+  "marketCapCr": 12632.87,
+  "sector": "Auto Components",
+  "industry": "Auto Components & Equipments",
+  "pe": 44.5
+ },
+ {
+  "name": "Vedant Fashions Ltd (Manyavar)",
+  "tier": "Microcap",
+  "verdict": "AMBER",
+  "marketCapCr": 11762.56,
+  "sector": "Retailing",
+  "industry": "Speciality Retail",
+  "pe": 29.1
+ },
+ {
+  "name": "WeWork India Management Ltd",
+  "tier": "Microcap",
+  "verdict": "AMBER",
+  "marketCapCr": 9824.9,
+  "sector": "Commercial Services & Supplies",
+  "industry": "Diversified Commercial Services",
+  "pe": 96.2
+ },
+ {
+  "name": "TSF Investments Ltd",
+  "tier": "Microcap",
+  "verdict": "AMBER",
+  "marketCapCr": 9995.78,
+  "sector": "Finance",
+  "industry": "Investment Company",
+  "pe": 18.6
+ },
+ {
+  "name": "Paras Defence and Space Technologies Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 12274.25,
+  "sector": "Aerospace & Defense",
+  "industry": "Aerospace & Defense",
+  "pe": 120.8
+ },
+ {
+  "name": "Strides Pharma Science Ltd",
+  "tier": "Microcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 9044.23,
+  "sector": "Pharmaceuticals & Biotechnology",
+  "industry": "Pharmaceuticals",
+  "pe": 15.5
+ },
+ {
+  "name": "Sandur Manganese & Iron Ores Ltd",
+  "tier": "Microcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 7683.05,
+  "sector": "Ferrous Metals",
+  "industry": "Iron & Steel",
+  "pe": 9.0
+ },
+ {
+  "name": "Voltamp Transformers Ltd",
+  "tier": "Microcap",
+  "verdict": "AMBER",
+  "marketCapCr": 9723.92,
+  "sector": "Electrical Equipment",
+  "industry": "Heavy Electrical Equipment",
+  "pe": 30.1
+ },
+ {
+  "name": "Alkyl Amines Chemicals Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 7641.45,
+  "sector": "Chemicals & Petrochemicals",
+  "industry": "Specialty Chemicals",
+  "pe": 40.1
+ },
+ {
+  "name": "Sudeep Pharma Ltd",
+  "tier": "Microcap",
+  "verdict": "AMBER",
+  "marketCapCr": 17346.32,
+  "sector": "Pharmaceuticals & Biotechnology",
+  "industry": "Pharmaceuticals",
+  "pe": 91.4
+ },
+ {
+  "name": "PC Jeweller Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 13468.51,
+  "sector": "Consumer Durables",
+  "industry": "Gems, Jewellery And Watches",
+  "pe": 15.8
+ },
+ {
+  "name": "Pearl Global Industries Ltd",
+  "tier": "Microcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 14284.19,
+  "sector": "Textiles & Apparels",
+  "industry": "Garments & Apparels",
+  "pe": 39.4
+ },
+ {
+  "name": "Equitas Small Finance Bank Ltd",
+  "tier": "Microcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 5671.32,
+  "sector": "Banks",
+  "industry": "Other Bank",
+  "pe": 8.0
+ },
+ {
+  "name": "P N Gadgil Jewellers Ltd",
+  "tier": "Microcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 8537.88,
+  "sector": "Consumer Durables",
+  "industry": "Gems, Jewellery And Watches",
+  "pe": 17.4
+ },
+ {
+  "name": "Banco Products (India) Ltd",
+  "tier": "Microcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 11461.65,
+  "sector": "Auto Components",
+  "industry": "Auto Components & Equipments",
+  "pe": 22.4
+ },
+ {
+  "name": "Thyrocare Technologies Ltd",
+  "tier": "Microcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 7915.42,
+  "sector": "Healthcare Services",
+  "industry": "Healthcare Service Provider",
+  "pe": 45.3
+ },
+ {
+  "name": "Tips Music Ltd",
+  "tier": "Microcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 9789.46,
+  "sector": "Entertainment",
+  "industry": "Media & Entertainment",
+  "pe": 42.9
+ },
+ {
+  "name": "Religare Enterprises Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 7402.89,
+  "sector": "Finance",
+  "industry": "Investment Company",
+  "pe": 162.5
+ },
+ {
+  "name": "MedPlus Health Services Ltd",
+  "tier": "Microcap",
+  "verdict": "AMBER",
+  "marketCapCr": 7866.53,
+  "sector": "Retailing",
+  "industry": "Pharmacy Retail",
+  "pe": 37.3
+ },
+ {
+  "name": "Embassy Developments Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 6994.89,
+  "sector": "Realty",
+  "industry": "Residential, Commercial Projects",
+  "pe": 76.6
+ },
+ {
+  "name": "Sri Lotus Developers and Realty Ltd",
+  "tier": "Microcap",
+  "verdict": "GREEN",
+  "marketCapCr": 11436.13,
+  "sector": "Realty",
+  "industry": "Residential, Commercial Projects",
+  "pe": 39.3
+ },
+ {
+  "name": "Quality Power Electrical Equipments Ltd",
+  "tier": "Microcap",
+  "verdict": "AMBER",
+  "marketCapCr": 13221.12,
+  "sector": "Electrical Equipment",
+  "industry": "Heavy Electrical Equipment",
+  "pe": 93.0
+ },
+ {
+  "name": "Eureka Forbes Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 7630.93,
+  "sector": "Consumer Durables",
+  "industry": "Household Appliances",
+  "pe": 35.7
+ },
+ {
+  "name": "Welspun Enterprises Ltd",
+  "tier": "Microcap",
+  "verdict": "GREEN",
+  "marketCapCr": 9228.63,
+  "sector": "Construction",
+  "industry": "Civil Construction",
+  "pe": 16.7
+ },
+ {
+  "name": "Star Cement Ltd",
+  "tier": "Microcap",
+  "verdict": "AMBER",
+  "marketCapCr": 6515.74,
+  "sector": "Cement & Cement Products",
+  "industry": "Cement & Cement Products",
+  "pe": 18.9
+ },
+ {
+  "name": "Sheela Foam Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 5729.43,
+  "sector": "Consumer Durables",
+  "industry": "Furniture, Home Furnishing",
+  "pe": 24.5
+ },
+ {
+  "name": "Tanla Solutions Ltd",
+  "tier": "Microcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 8555.56,
+  "sector": "IT - Software",
+  "industry": "Software Products",
+  "pe": 15.4
+ },
+ {
+  "name": "Jayaswal Neco Industries Ltd",
+  "tier": "Microcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 9228.35,
+  "sector": "Industrial Products",
+  "industry": "Iron & Steel Products",
+  "pe": 7.2
+ },
+ {
+  "name": "Le Travenues Technology Ltd (ixigo)",
+  "tier": "Microcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 6836.43,
+  "sector": "Leisure Services",
+  "industry": "Tour, Travel Related Services",
+  "pe": 58.0
+ },
+ {
+  "name": "India Shelter Finance Corporation Ltd",
+  "tier": "Microcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 6594.13,
+  "sector": "Finance",
+  "industry": "Housing Finance Company",
+  "pe": 13.0
+ },
+ {
+  "name": "Borosil Renewables Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 5736.02,
+  "sector": "Industrial Products",
+  "industry": "Glass - Industrial",
+  "pe": 14.5
+ },
+ {
+  "name": "Sudarshan Chemical Industries Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 8806.62,
+  "sector": "Chemicals & Petrochemicals",
+  "industry": "Dyes And Pigments",
+  "pe": 58.3
+ },
+ {
+  "name": "Yatharth Hospital & Trauma Care Services Ltd",
+  "tier": "Microcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": null,
+  "sector": "Healthcare Services",
+  "industry": "Hospital",
+  "pe": 55.5
+ },
+ {
+  "name": "Power Mech Projects Ltd",
+  "tier": "Microcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 7800.84,
+  "sector": "Construction",
+  "industry": "Civil Construction",
+  "pe": 19.4
+ },
+ {
+  "name": "KRN Heat Exchanger and Refrigeration Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 6520.62,
+  "sector": "Industrial Products",
+  "industry": "Other Industrial Products",
+  "pe": 57.1
+ },
+ {
+  "name": "V2 Retail Ltd",
+  "tier": "Microcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 511.32,
+  "sector": "Retailing",
+  "industry": "Speciality Retail",
+  "pe": 32.2
+ },
+ {
+  "name": "Aditya Vision Ltd",
+  "tier": "Microcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 6471.65,
+  "sector": "Retailing",
+  "industry": "Speciality Retail",
+  "pe": 44.5
+ },
+ {
+  "name": "Indo Count Industries Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 13518.98,
+  "sector": "Textiles & Apparels",
+  "industry": "Other Textile Products",
+  "pe": 55.5
+ },
+ {
+  "name": "KRBL Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 9137.67,
+  "sector": "Agricultural Food & other Products",
+  "industry": "Other Agricultural Products",
+  "pe": 10.7
+ },
+ {
+  "name": "India Glycols Ltd",
+  "tier": "Microcap",
+  "verdict": "AMBER",
+  "marketCapCr": 1832.78,
+  "sector": "Beverages",
+  "industry": "Breweries & Distilleries",
+  "pe": 8.7
+ },
+ {
+  "name": "Sharda Cropchem Ltd",
+  "tier": "Microcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 6024.93,
+  "sector": "Fertilizers & Agrochemicals",
+  "industry": "Pesticides & Agrochemicals",
+  "pe": 9.4
+ },
+ {
+  "name": "GMR Power and Urban Infra Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 6943.37,
+  "sector": "Power",
+  "industry": "Power Generation",
+  "pe": 16.5
+ },
+ {
+  "name": "Cera Sanitaryware Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 6335,
+  "sector": "Consumer Durables",
+  "industry": "Sanitary Ware",
+  "pe": 25.6
+ },
+ {
+  "name": "KPI Green Energy Ltd",
+  "tier": "Microcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 5953.88,
+  "sector": "Power",
+  "industry": "Power Generation",
+  "pe": 13.7
+ },
+ {
+  "name": "Orkla India Ltd",
+  "tier": "Microcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 7264.79,
+  "sector": "Food Products",
+  "industry": "Other Food Products",
+  "pe": 23.6
+ },
+ {
+  "name": "Westlife Development Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 10052.81,
+  "sector": "Leisure Services",
+  "industry": "Restaurants",
+  "pe": 2712.5
+ },
+ {
+  "name": "Pricol Ltd",
+  "tier": "Microcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 7776.98,
+  "sector": "Auto Components",
+  "industry": "Auto Components & Equipments",
+  "pe": 26.6
+ },
+ {
+  "name": "Balaji Amines Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 5892.36,
+  "sector": "Chemicals & Petrochemicals",
+  "industry": "Specialty Chemicals",
+  "pe": 24.9
+ },
+ {
+  "name": "Safari Industries (India) Ltd",
+  "tier": "Microcap",
+  "verdict": "AMBER",
+  "marketCapCr": null,
+  "sector": "Consumer Durables",
+  "industry": "Plastic Products - Consumer",
+  "pe": 50.2
+ },
+ {
+  "name": "Maharashtra Seamless Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 6698.08,
+  "sector": "Industrial Products",
+  "industry": "Iron & Steel Products",
+  "pe": 9.7
+ },
+ {
+  "name": "Rain Industries Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 5362.19,
+  "sector": "Chemicals & Petrochemicals",
+  "industry": "Petrochemicals",
+  "pe": 8.4
+ },
+ {
+  "name": "Inox Green Energy Services Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 4447.82,
+  "sector": "Commercial Services & Supplies",
+  "industry": "Diversified Commercial Services",
+  "pe": 33.7
+ },
+ {
+  "name": "Cello World Ltd",
+  "tier": "Microcap",
+  "verdict": "AMBER",
+  "marketCapCr": 7939.44,
+  "sector": "Consumer Durables",
+  "industry": "Houseware",
+  "pe": 25.3
+ },
+ {
+  "name": "Birla Corporation Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 6417.84,
+  "sector": "Cement & Cement Products",
+  "industry": "Cement & Cement Products",
+  "pe": 12.7
+ },
+ {
+  "name": "EPL Ltd",
+  "tier": "Microcap",
+  "verdict": "AMBER",
+  "marketCapCr": 7083.12,
+  "sector": "Industrial Products",
+  "industry": "Packaging",
+  "pe": 17.0
+ },
+ {
+  "name": "Mishra Dhatu Nigam Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 7346.73,
+  "sector": "Aerospace & Defense",
+  "industry": "Aerospace & Defense",
+  "pe": 48.9
+ },
+ {
+  "name": "Nesco Ltd",
+  "tier": "Microcap",
+  "verdict": "AMBER",
+  "marketCapCr": 7951.4,
+  "sector": "Commercial Services & Supplies",
+  "industry": "Diversified Commercial Services",
+  "pe": 19.7
+ },
+ {
+  "name": "Gujarat Narmada Valley Fertilizers & Chemicals Ltd",
+  "tier": "Microcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": null,
+  "sector": "Chemicals & Petrochemicals",
+  "industry": "Commodity Chemicals",
+  "pe": 6.1
+ },
+ {
+  "name": "Jyothy Labs Ltd",
+  "tier": "Microcap",
+  "verdict": "AMBER",
+  "marketCapCr": 7439.92,
+  "sector": "Household Products",
+  "industry": "Household Products",
+  "pe": 19.9
+ },
+ {
+  "name": "SKF India Ltd",
+  "tier": "Microcap",
+  "verdict": "AMBER",
+  "marketCapCr": 7010.39,
+  "sector": "Industrial Products",
+  "industry": "Abrasives & Bearings",
+  "pe": 43.9
+ },
+ {
+  "name": "Piccadily Agro Industries Ltd",
+  "tier": "Microcap",
+  "verdict": "AMBER",
+  "marketCapCr": 4596.88,
+  "sector": "Beverages",
+  "industry": "Breweries & Distilleries",
+  "pe": 33.7
+ },
+ {
+  "name": "Indian Metals & Ferro Alloys Ltd",
+  "tier": "Microcap",
+  "verdict": "GREEN",
+  "marketCapCr": null,
+  "sector": "Ferrous Metals",
+  "industry": "Ferro & Silica Manganese",
+  "pe": 9.3
+ },
+ {
+  "name": "JK Lakshmi Cement Ltd",
+  "tier": "Microcap",
+  "verdict": "GREEN",
+  "marketCapCr": 6792.41,
+  "sector": "Cement & Cement Products",
+  "industry": "Cement & Cement Products",
+  "pe": 20.9
+ },
+ {
+  "name": "Gujarat Pipavav Port Ltd",
+  "tier": "Microcap",
+  "verdict": "GREEN",
+  "marketCapCr": 8215.7,
+  "sector": "Transport Infrastructure",
+  "industry": "Port & Port services",
+  "pe": 14.4
+ },
+ {
+  "name": "JK Paper Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 6384.84,
+  "sector": "Paper, Forest & Jute Products",
+  "industry": "Paper & Paper Products",
+  "pe": 18.1
+ },
+ {
+  "name": "RedTape Ltd",
+  "tier": "Microcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 6005.72,
+  "sector": "Consumer Durables",
+  "industry": "Footwear",
+  "pe": 23.6
+ },
+ {
+  "name": "Jeena Sikho Lifecare Ltd",
+  "tier": "Microcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 3863.78,
+  "sector": "Leisure Services",
+  "industry": "Wellness",
+  "pe": 18.1
+ },
+ {
+  "name": "Sun Pharma Advanced Research Company Ltd (SPARC)",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": null,
+  "sector": "Pharmaceuticals & Biotechnology",
+  "industry": "Pharmaceuticals",
+  "pe": 3.5
+ },
+ {
+  "name": "Dynamatic Technologies Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 9804.18,
+  "sector": "Industrial Manufacturing",
+  "industry": "Industrial Products",
+  "pe": 119.5
+ },
+ {
+  "name": "Ethos Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 7383.33,
+  "sector": "Consumer Durables",
+  "industry": "Gems, Jewellery And Watches",
+  "pe": 66.5
+ },
+ {
+  "name": "Rashtriya Chemicals & Fertilizers Ltd (RCF)",
+  "tier": "Microcap",
+  "verdict": "AMBER",
+  "marketCapCr": 5462.87,
+  "sector": "Fertilizers & Agrochemicals",
+  "industry": "Fertilizers",
+  "pe": 12.4
+ },
+ {
+  "name": "Archean Chemical Industries Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 6592.52,
+  "sector": "Chemicals & Petrochemicals",
+  "industry": "Specialty Chemicals",
+  "pe": 65.5
+ },
+ {
+  "name": "Shakti Pumps (India) Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": null,
+  "sector": "Industrial Products",
+  "industry": "Compressors, Pumps & Diesel Engines",
+  "pe": 27.4
+ },
+ {
+  "name": "Supriya Lifescience Ltd",
+  "tier": "Microcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 5754.52,
+  "sector": "Pharmaceuticals & Biotechnology",
+  "industry": "Pharmaceuticals",
+  "pe": 32.3
+ },
+ {
+  "name": "Campus Activewear Ltd",
+  "tier": "Microcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 6264.9,
+  "sector": "Consumer Durables",
+  "industry": "Footwear",
+  "pe": 57.5
+ },
+ {
+  "name": "Vikram Solar Ltd",
+  "tier": "Microcap",
+  "verdict": "GREEN",
+  "marketCapCr": 5865.22,
+  "sector": "Electrical Equipment",
+  "industry": "Other Electrical Equipment",
+  "pe": 24.2
+ },
+ {
+  "name": "AXISCADES Technologies Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 7997.98,
+  "sector": "Aerospace & Defense",
+  "industry": "Aerospace & Defense",
+  "pe": 243.3
+ },
+ {
+  "name": "Ashapura Minechem Ltd",
+  "tier": "Microcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 3854.63,
+  "sector": "Minerals & Mining",
+  "industry": "Industrial Minerals",
+  "pe": 10.5
+ },
+ {
+  "name": "Seshaasai Technologies Ltd",
+  "tier": "Microcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 4223.36,
+  "sector": "Financial Technology (Fintech)",
+  "industry": "Financial Technology (Fintech)",
+  "pe": 15.4
+ },
+ {
+  "name": "Transrail Lighting Ltd",
+  "tier": "Microcap",
+  "verdict": "AMBER",
+  "marketCapCr": 5520.54,
+  "sector": "Electrical Equipment",
+  "industry": "Heavy Electrical Equipment",
+  "pe": 12.8
+ },
+ {
+  "name": "Gujarat Ambuja Exports Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 6041.52,
+  "sector": "Agricultural Food & other Products",
+  "industry": "Other Agricultural Products",
+  "pe": 11.9
+ },
+ {
+  "name": "Arvind Fashions Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 4586.22,
+  "sector": "Retailing",
+  "industry": "Speciality Retail",
+  "pe": 32.4
+ },
+ {
+  "name": "Senco Gold Ltd",
+  "tier": "Microcap",
+  "verdict": "GREEN",
+  "marketCapCr": 4800.89,
+  "sector": "Consumer Durables",
+  "industry": "Gems, Jewellery And Watches",
+  "pe": 7.9
+ },
+ {
+  "name": "Dilip Buildcon Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 6239.5,
+  "sector": "Construction",
+  "industry": "Civil Construction",
+  "pe": 11.3
+ },
+ {
+  "name": "Fiem Industries Ltd",
+  "tier": "Microcap",
+  "verdict": "GREEN",
+  "marketCapCr": 5543.71,
+  "sector": "Auto Components",
+  "industry": "Auto Components & Equipments",
+  "pe": 19.6
+ },
+ {
+  "name": "Gokul Agro Resources Ltd",
+  "tier": "Microcap",
+  "verdict": "GREEN",
+  "marketCapCr": 5883.27,
+  "sector": "Agricultural Food & other Products",
+  "industry": "Edible Oil",
+  "pe": 12.6
+ },
+ {
+  "name": "Gujarat State Fertilizers & Chemicals Ltd (GSFC)",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": null,
+  "sector": "Fertilizers & Agrochemicals",
+  "industry": "Fertilizers",
+  "pe": 9.5
+ },
+ {
+  "name": "Just Dial Ltd",
+  "tier": "Microcap",
+  "verdict": "AMBER",
+  "marketCapCr": 5969.35,
+  "sector": "Retailing",
+  "industry": "Internet & Catalogue Retail",
+  "pe": 43.0
+ },
+ {
+  "name": "DB Realty Ltd (Valor Estate)",
+  "tier": "Microcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 4621.34,
+  "sector": "Realty",
+  "industry": "Residential, Commercial Projects",
+  "pe": 114.3
+ },
+ {
+  "name": "Mrs Bectors Food Specialities Ltd",
+  "tier": "Microcap",
+  "verdict": "AMBER",
+  "marketCapCr": null,
+  "sector": null,
+  "industry": null,
+  "pe": null
+ },
+ {
+  "name": "DCB Bank Ltd",
+  "tier": "Microcap",
+  "verdict": "GREEN",
+  "marketCapCr": 6998.53,
+  "sector": "Banks",
+  "industry": "Private Sector Bank",
+  "pe": 8.4
+ },
+ {
+  "name": "Ion Exchange (India) Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": null,
+  "sector": "Other Utilities",
+  "industry": "Water Supply & Management",
+  "pe": 45.1
+ },
+ {
+  "name": "V-Mart Retail Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 6281.6,
+  "sector": "Retailing",
+  "industry": "Diversified Retail",
+  "pe": 47.4
+ },
+ {
+  "name": "Aarti Pharmalabs Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 10521.42,
+  "sector": "Pharmaceuticals & Biotechnology",
+  "industry": "Pharmaceuticals",
+  "pe": 41.3
+ },
+ {
+  "name": "PNC Infratech Ltd",
+  "tier": "Microcap",
+  "verdict": "AMBER",
+  "marketCapCr": 3122.75,
+  "sector": "Construction",
+  "industry": "Civil Construction",
+  "pe": 5.0
+ },
+ {
+  "name": "Skipper Ltd",
+  "tier": "Microcap",
+  "verdict": "AMBER",
+  "marketCapCr": 5690.76,
+  "sector": "Electrical Equipment",
+  "industry": "Heavy Electrical Equipment",
+  "pe": 25.1
+ },
+ {
+  "name": "Alok Industries Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 3937.43,
+  "sector": "Textiles & Apparels",
+  "industry": "Other Textile Products",
+  "pe": 1.7
+ },
+ {
+  "name": "Praj Industries Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 4576.94,
+  "sector": "Industrial Manufacturing",
+  "industry": "Industrial Products",
+  "pe": 84.2
+ },
+ {
+  "name": "CSB Bank Ltd",
+  "tier": "Microcap",
+  "verdict": "AMBER",
+  "marketCapCr": 4944.06,
+  "sector": "Banks",
+  "industry": "Private Sector Bank",
+  "pe": 7.2
+ },
+ {
+  "name": "TVS Supply Chain Solutions Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 5438.08,
+  "sector": "Transport Services",
+  "industry": "Logistics Solution Provider",
+  "pe": 60.3
+ },
+ {
+  "name": "Gokaldas Exports Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 6528.31,
+  "sector": "Textiles & Apparels",
+  "industry": "Garments & Apparels",
+  "pe": 47.8
+ },
+ {
+  "name": "Triveni Engineering & Industries Ltd",
+  "tier": "Microcap",
+  "verdict": "AMBER",
+  "marketCapCr": null,
+  "sector": "Agricultural Food & other Products",
+  "industry": "Sugar",
+  "pe": 17.8
+ },
+ {
+  "name": "Jana Small Finance Bank Ltd",
+  "tier": "Microcap",
+  "verdict": "AMBER",
+  "marketCapCr": 4163.4,
+  "sector": "Banks",
+  "industry": "Other Bank",
+  "pe": 8.7
+ },
+ {
+  "name": "Neogen Chemicals Ltd",
+  "tier": "Microcap",
+  "verdict": "AMBER",
+  "marketCapCr": 8669.59,
+  "sector": "Chemicals & Petrochemicals",
+  "industry": "Specialty Chemicals",
+  "pe": 214.6
+ },
+ {
+  "name": "Avenue Supermarts Ltd (DMart)",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": null,
+  "sector": null,
+  "industry": null,
+  "pe": null
+ },
+ {
+  "name": "Fedbank Financial Services Ltd",
+  "tier": "Microcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 4752.99,
+  "sector": "Finance",
+  "industry": "Non Banking Financial Company (NBFC)",
+  "pe": 11.0
+ },
+ {
+  "name": "Hindustan Construction Company Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 3926.6,
+  "sector": "Construction",
+  "industry": "Civil Construction",
+  "pe": 35.7
+ },
+ {
+  "name": "Happiest Minds Technologies Ltd",
+  "tier": "Microcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 4556.06,
+  "sector": "IT - Software",
+  "industry": "Computers - Software & Consulting",
+  "pe": 18.5
+ },
+ {
+  "name": "Saatvik Green Energy Ltd",
+  "tier": "Microcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 5587.13,
+  "sector": "Electrical Equipment",
+  "industry": "Other Electrical Equipment",
+  "pe": 29.2
+ },
+ {
+  "name": "Greaves Cotton Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 7918.35,
+  "sector": "Industrial Products",
+  "industry": "Compressors, Pumps & Diesel Engines",
+  "pe": 88.2
+ },
+ {
+  "name": "Optiemus Infracom Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 6617.8,
+  "sector": "Telecom -  Equipment & Accessories",
+  "industry": "Telecom -  Equipment & Accessories",
+  "pe": 86.7
+ },
+ {
+  "name": "Smartworks Coworking Spaces Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 5628.27,
+  "sector": "Commercial Services & Supplies",
+  "industry": "Diversified Commercial Services",
+  "pe": 99.8
+ },
+ {
+  "name": "Jai Balaji Industries Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 5316.32,
+  "sector": "Ferrous Metals",
+  "industry": "Iron & Steel",
+  "pe": 18.1
+ },
+ {
+  "name": "Prism Johnson Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 5124.15,
+  "sector": "Cement & Cement Products",
+  "industry": "Cement & Cement Products",
+  "pe": 32.0
+ },
+ {
+  "name": "MOIL Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 4760.37,
+  "sector": "Minerals & Mining",
+  "industry": "Industrial Minerals",
+  "pe": 17.8
+ },
+ {
+  "name": "Ahluwalia Contracts (India) Ltd",
+  "tier": "Microcap",
+  "verdict": "AMBER",
+  "marketCapCr": 3371.25,
+  "sector": "Construction",
+  "industry": "Civil Construction",
+  "pe": 16.9
+ },
+ {
+  "name": "IFB Industries Ltd",
+  "tier": "Microcap",
+  "verdict": "AMBER",
+  "marketCapCr": 4902.38,
+  "sector": "Consumer Durables",
+  "industry": "Household Appliances",
+  "pe": 30.8
+ },
+ {
+  "name": "Jamna Auto Industries Ltd",
+  "tier": "Microcap",
+  "verdict": "GREEN",
+  "marketCapCr": 4904.43,
+  "sector": "Auto Components",
+  "industry": "Auto Components & Equipments",
+  "pe": 19.0
+ },
+ {
+  "name": "Balu Forge Industries Ltd",
+  "tier": "Microcap",
+  "verdict": "AMBER",
+  "marketCapCr": 6215.09,
+  "sector": "Industrial Products",
+  "industry": "Castings & Forgings",
+  "pe": 22.3
+ },
+ {
+  "name": "Entero Healthcare Solutions Ltd",
+  "tier": "Microcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 7712.28,
+  "sector": "Retailing",
+  "industry": "Pharmacy Retail",
+  "pe": 53.9
+ },
+ {
+  "name": "Mastek Ltd",
+  "tier": "Microcap",
+  "verdict": "GREEN",
+  "marketCapCr": 4859.44,
+  "sector": "IT - Software",
+  "industry": "Computers - Software & Consulting",
+  "pe": 11.0
+ },
+ {
+  "name": "Surya Roshni Ltd",
+  "tier": "Microcap",
+  "verdict": "AMBER",
+  "marketCapCr": 4390.68,
+  "sector": "Industrial Products",
+  "industry": "Iron & Steel Products",
+  "pe": 14.0
+ },
+ {
+  "name": "Laxmi Organic Industries Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 4221.76,
+  "sector": "Chemicals & Petrochemicals",
+  "industry": "Specialty Chemicals",
+  "pe": 24.9
+ },
+ {
+  "name": "Subros Ltd",
+  "tier": "Microcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 4208.35,
+  "sector": "Industrial Products",
+  "industry": "Other Industrial Products",
+  "pe": 24.0
+ },
+ {
+  "name": "Puravankara Ltd",
+  "tier": "Microcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 4740.14,
+  "sector": "Realty",
+  "industry": "Residential, Commercial Projects",
+  "pe": 26.9
+ },
+ {
+  "name": "Indigo Paints Ltd",
+  "tier": "Microcap",
+  "verdict": "AMBER",
+  "marketCapCr": 5237.83,
+  "sector": "Consumer Durables",
+  "industry": "Paints",
+  "pe": 34.2
+ },
+ {
+  "name": "PTC India Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 4004.99,
+  "sector": "Power",
+  "industry": "Power Trading",
+  "pe": 8.6
+ },
+ {
+  "name": "Datamatics Global Services Ltd",
+  "tier": "Microcap",
+  "verdict": "AMBER",
+  "marketCapCr": 4195.44,
+  "sector": "IT - Services",
+  "industry": "IT Enabled Services",
+  "pe": 15.8
+ },
+ {
+  "name": "Electronics Mart India Ltd",
+  "tier": "Microcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 5107.54,
+  "sector": "Retailing",
+  "industry": "Diversified Retail",
+  "pe": 22.3
+ },
+ {
+  "name": "Sterling and Wilson Renewable Energy Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 3696.96,
+  "sector": "Construction",
+  "industry": "Civil Construction",
+  "pe": 16.2
+ },
+ {
+  "name": "Thomas Cook (India) Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 6269.41,
+  "sector": "Leisure Services",
+  "industry": "Tour, Travel Related Services",
+  "pe": 27.7
+ },
+ {
+  "name": "Shree Renuka Sugars Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 4233.57,
+  "sector": "Agricultural Food & other Products",
+  "industry": "Sugar",
+  "pe": 0.9
+ },
+ {
+  "name": "Restaurant Brands Asia Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 6828.85,
+  "sector": "Leisure Services",
+  "industry": "Restaurants",
+  "pe": 930.0
+ },
+ {
+  "name": "Quess Corp Ltd",
+  "tier": "Microcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 5077.18,
+  "sector": "Commercial Services & Supplies",
+  "industry": "Diversified Commercial Services",
+  "pe": 17.9
+ },
+ {
+  "name": "Network18 Media & Investment Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": null,
+  "sector": null,
+  "industry": null,
+  "pe": null
+ },
+ {
+  "name": "VIP Industries Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": null,
+  "sector": "Consumer Durables",
+  "industry": "Plastic Products - Consumer",
+  "pe": 186.5
+ },
+ {
+  "name": "Capillary Technologies India Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 3979.92,
+  "sector": "IT - Software",
+  "industry": "Software Products",
+  "pe": 55.4
+ },
+ {
+  "name": "Raymond Lifestyle Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 3311.72,
+  "sector": "Textiles & Apparels",
+  "industry": "Other Textile Products",
+  "pe": 23.9
+ },
+ {
+  "name": "Electrosteel Castings Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 3860.77,
+  "sector": "Industrial Products",
+  "industry": "Iron & Steel Products",
+  "pe": 29.2
+ },
+ {
+  "name": "GMM Pfaudler Ltd",
+  "tier": "Microcap",
+  "verdict": "AMBER",
+  "marketCapCr": null,
+  "sector": "Industrial Manufacturing",
+  "industry": "Industrial Products",
+  "pe": 57.7
+ },
+ {
+  "name": "Texmaco Rail & Engineering Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 4904.65,
+  "sector": "Industrial Manufacturing",
+  "industry": "Railway Wagons",
+  "pe": 24.9
+ },
+ {
+  "name": "RattanIndia Enterprises Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 3209.63,
+  "sector": "Retailing",
+  "industry": "E-Retail/ E-Commerce",
+  "pe": 84.4
+ },
+ {
+  "name": "Sunteck Realty Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 4871.28,
+  "sector": "Realty",
+  "industry": "Residential, Commercial Projects",
+  "pe": 21.8
+ },
+ {
+  "name": "CMS Info Systems Ltd",
+  "tier": "Microcap",
+  "verdict": "AMBER",
+  "marketCapCr": null,
+  "sector": "Commercial Services & Supplies",
+  "industry": "Diversified Commercial Services",
+  "pe": 10.8
+ },
+ {
+  "name": "Bajaj Electricals Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 3202.34,
+  "sector": "Consumer Durables",
+  "industry": "Household Appliances",
+  "pe": 124.5
+ },
+ {
+  "name": "Websol Energy System Ltd",
+  "tier": "Microcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 3150.73,
+  "sector": "Electrical Equipment",
+  "industry": "Other Electrical Equipment",
+  "pe": 9.0
+ },
+ {
+  "name": "MSTC Ltd",
+  "tier": "Microcap",
+  "verdict": "AMBER",
+  "marketCapCr": 4412.79,
+  "sector": "Commercial Services & Supplies",
+  "industry": "Trading & Distributors",
+  "pe": 16.9
+ },
+ {
+  "name": "Rallis India Ltd",
+  "tier": "Microcap",
+  "verdict": "AMBER",
+  "marketCapCr": 3516.0,
+  "sector": "Fertilizers & Agrochemicals",
+  "industry": "Pesticides & Agrochemicals",
+  "pe": 22.2
+ },
+ {
+  "name": "Vaibhav Global Ltd",
+  "tier": "Microcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 2479.83,
+  "sector": "Consumer Durables",
+  "industry": "Gems, Jewellery And Watches",
+  "pe": 8.9
+ },
+ {
+  "name": "Aurionpro Solutions Ltd",
+  "tier": "Microcap",
+  "verdict": "AMBER",
+  "marketCapCr": 3641.34,
+  "sector": "IT - Software",
+  "industry": "Computers - Software & Consulting",
+  "pe": 17.8
+ },
+ {
+  "name": "Refex Industries Ltd",
+  "tier": "Microcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 2762.23,
+  "sector": "Other Utilities",
+  "industry": "Waste Management",
+  "pe": 9.3
+ },
+ {
+  "name": "GHCL Ltd",
+  "tier": "Microcap",
+  "verdict": "AMBER",
+  "marketCapCr": 4381.63,
+  "sector": "Chemicals & Petrochemicals",
+  "industry": "Commodity Chemicals",
+  "pe": 9.5
+ },
+ {
+  "name": "Styrenix Performance Materials Ltd",
+  "tier": "Microcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 3166.11,
+  "sector": "Chemicals & Petrochemicals",
+  "industry": "Specialty Chemicals",
+  "pe": 12.4
+ },
+ {
+  "name": "KNR Constructions Ltd",
+  "tier": "Microcap",
+  "verdict": "AMBER",
+  "marketCapCr": 2785.62,
+  "sector": "Construction",
+  "industry": "Civil Construction",
+  "pe": 9.2
+ },
+ {
+  "name": "Kaveri Seed Company Ltd",
+  "tier": "Microcap",
+  "verdict": "AMBER",
+  "marketCapCr": 3664.52,
+  "sector": "Agricultural Food & other Products",
+  "industry": "Other Agricultural Products",
+  "pe": 14.4
+ },
+ {
+  "name": "Hemisphere Properties India Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 3098.63,
+  "sector": "Commercial Services & Supplies",
+  "industry": "Diversified Commercial Services",
+  "pe": null
+ },
+ {
+  "name": "Samhi Hotels Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 3493.99,
+  "sector": "Leisure Services",
+  "industry": "Hotels & Resorts",
+  "pe": 8.4
+ },
+ {
+  "name": "TARC Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 3626.11,
+  "sector": "Realty",
+  "industry": "Residential, Commercial Projects",
+  "pe": 471.2
+ },
+ {
+  "name": "Aarti Drugs Ltd",
+  "tier": "Microcap",
+  "verdict": "GREEN",
+  "marketCapCr": 5003.79,
+  "sector": "Pharmaceuticals & Biotechnology",
+  "industry": "Pharmaceuticals",
+  "pe": 21.7
+ },
+ {
+  "name": "The Anup Engineering Ltd",
+  "tier": "Microcap",
+  "verdict": "AMBER",
+  "marketCapCr": null,
+  "sector": "Industrial Manufacturing",
+  "industry": "Industrial Products",
+  "pe": 56.9
+ },
+ {
+  "name": "Enviro Infra Engineers Ltd",
+  "tier": "Microcap",
+  "verdict": "AMBER",
+  "marketCapCr": 2921.17,
+  "sector": "Other Utilities",
+  "industry": "Water Supply & Management",
+  "pe": 17.3
+ },
+ {
+  "name": "Oswal Pumps Ltd",
+  "tier": "Microcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 2560.56,
+  "sector": "Industrial Products",
+  "industry": "Compressors, Pumps & Diesel Engines",
+  "pe": 9.2
+ },
+ {
+  "name": "Share India Securities Ltd",
+  "tier": "Microcap",
+  "verdict": "AMBER",
+  "marketCapCr": 3698.45,
+  "sector": "Capital Markets",
+  "industry": "Stockbroking & Allied",
+  "pe": 10.1
+ },
+ {
+  "name": "Advanced Enzyme Technologies Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 3248.99,
+  "sector": "Pharmaceuticals & Biotechnology",
+  "industry": "Biotechnology",
+  "pe": 19.6
+ },
+ {
+  "name": "H.G. Infra Engineering Ltd",
+  "tier": "Microcap",
+  "verdict": "AMBER",
+  "marketCapCr": null,
+  "sector": "Construction",
+  "industry": "Civil Construction",
+  "pe": 8.4
+ },
+ {
+  "name": "National Fertilizers Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 3065.44,
+  "sector": "Fertilizers & Agrochemicals",
+  "industry": "Fertilizers",
+  "pe": 7.5
+ },
+ {
+  "name": "Heritage Foods Ltd",
+  "tier": "Microcap",
+  "verdict": "AMBER",
+  "marketCapCr": 3356.07,
+  "sector": "Food Products",
+  "industry": "Dairy Products",
+  "pe": 29.6
+ },
+ {
+  "name": "Route Mobile Ltd",
+  "tier": "Microcap",
+  "verdict": "AMBER",
+  "marketCapCr": 2702.05,
+  "sector": "Telecom - Services",
+  "industry": "Other Telecom Services",
+  "pe": 7.8
+ },
+ {
+  "name": "Ashoka Buildcon Ltd",
+  "tier": "Microcap",
+  "verdict": "AMBER",
+  "marketCapCr": 2995.03,
+  "sector": "Construction",
+  "industry": "Civil Construction",
+  "pe": 4.8
+ },
+ {
+  "name": "Crizac Ltd",
+  "tier": "Microcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 2677.99,
+  "sector": "Retailing",
+  "industry": "Internet & Catalogue Retail",
+  "pe": 12.8
+ },
+ {
+  "name": "Kitex Garments Ltd",
+  "tier": "Microcap",
+  "verdict": "AVOID",
+  "marketCapCr": 3380.45,
+  "sector": "Textiles & Apparels",
+  "industry": "Garments & Apparels",
+  "pe": 20.9
+ },
+ {
+  "name": "Orient Cement Ltd",
+  "tier": "Microcap",
+  "verdict": "GREEN",
+  "marketCapCr": 2439.7,
+  "sector": "Cement & Cement Products",
+  "industry": "Cement & Cement Products",
+  "pe": 12.4
+ },
+ {
+  "name": "Zaggle Prepaid Ocean Services Ltd",
+  "tier": "Microcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 2229.15,
+  "sector": "IT - Services",
+  "industry": "IT Enabled Services",
+  "pe": 18.8
+ },
+ {
+  "name": "Awfis Space Solutions Ltd",
+  "tier": "Microcap",
+  "verdict": "WATCHLIST",
+  "marketCapCr": 1971.35,
+  "sector": "Commercial Services & Supplies",
+  "industry": "Diversified Commercial Services",
+  "pe": 19.7
+ }
+]
